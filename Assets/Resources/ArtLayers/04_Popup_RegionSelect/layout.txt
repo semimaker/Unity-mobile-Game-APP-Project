@@ -1,0 +1,14 @@
+#source	Assets/Resources/Art/Backgrounds/All sources/04_Popup_RegionSelect.psd	2999263	639313216200000000
+bg_Dim	0	0	1920	1080	1
+popup_RegionSelect	151	90	1618	880	1
+Yeongnam_btn_Selected	1373	491	243	152	0
+Yeongnam_btn_Default	1373	491	243	160	1
+Gangwon_btn_Selected	1106	491	243	152	0
+Gangwon_btn_Default	1106	491	243	160	1
+Chungcheong_btn_Selected	839	491	243	152	0
+Chungcheong_btn_Default	839	491	243	160	1
+Honam_btn_Selected	572	491	243	152	0
+Honam_btn_Default	572	491	243	160	1
+Capital_btn_Default	305	491	243	160	0
+Capital_btn_Selected	305	491	243	160	1
+btn_Done	799	710	323	128	1

@@ -1,0 +1,925 @@
+fileFormatVersion: 2
+guid: cda1742d0088be7499e157448e2bf5ac
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2059397295189950918
+    second: 11_Game2_HelpPassengers_0
+  - first:
+      213: 2007792685655590742
+    second: 11_Game2_HelpPassengers_1
+  - first:
+      213: 3876993560710723629
+    second: 11_Game2_HelpPassengers_2
+  - first:
+      213: -5805450055406881613
+    second: 11_Game2_HelpPassengers_3
+  - first:
+      213: -8324169895735171534
+    second: 11_Game2_HelpPassengers_4
+  - first:
+      213: 4124556354740150215
+    second: 11_Game2_HelpPassengers_5
+  - first:
+      213: -2383092023445645705
+    second: 11_Game2_HelpPassengers_6
+  - first:
+      213: -5693896312872784721
+    second: 11_Game2_HelpPassengers_7
+  - first:
+      213: 8028107909952115734
+    second: 11_Game2_HelpPassengers_8
+  - first:
+      213: -362518781649170562
+    second: 11_Game2_HelpPassengers_9
+  - first:
+      213: 9189083497636020685
+    second: 11_Game2_HelpPassengers_10
+  - first:
+      213: 463551660535738174
+    second: 11_Game2_HelpPassengers_11
+  - first:
+      213: -836829783357016923
+    second: 11_Game2_HelpPassengers_12
+  - first:
+      213: 1974039995164275335
+    second: 11_Game2_HelpPassengers_13
+  - first:
+      213: 2036714753570914427
+    second: 11_Game2_HelpPassengers_14
+  - first:
+      213: -3518869632829833249
+    second: 11_Game2_HelpPassengers_15
+  - first:
+      213: -7108039180424309844
+    second: 11_Game2_HelpPassengers_16
+  - first:
+      213: 1169320297042435456
+    second: 11_Game2_HelpPassengers_17
+  - first:
+      213: 200109615484673537
+    second: 11_Game2_HelpPassengers_18
+  - first:
+      213: -477698944964002355
+    second: 11_Game2_HelpPassengers_19
+  - first:
+      213: 8616958228989083112
+    second: 11_Game2_HelpPassengers_20
+  - first:
+      213: 2009527894815449436
+    second: 11_Game2_HelpPassengers_21
+  - first:
+      213: -4626149655951725202
+    second: 11_Game2_HelpPassengers_22
+  - first:
+      213: -4004307829951072759
+    second: 11_Game2_HelpPassengers_23
+  - first:
+      213: 9141042188619064207
+    second: 11_Game2_HelpPassengers_24
+  - first:
+      213: 5017792495700793658
+    second: 11_Game2_HelpPassengers_25
+  - first:
+      213: -5794894818397928160
+    second: 11_Game2_HelpPassengers_26
+  - first:
+      213: -594852343823122035
+    second: 11_Game2_HelpPassengers_27
+  - first:
+      213: -137651540867456502
+    second: 11_Game2_HelpPassengers_28
+  - first:
+      213: 8629025239544146449
+    second: 11_Game2_HelpPassengers_29
+  - first:
+      213: -9155781045192658913
+    second: 11_Game2_HelpPassengers_30
+  - first:
+      213: 6891584464022773049
+    second: 11_Game2_HelpPassengers_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 11_Game2_HelpPassengers_0
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 873
+        width: 105
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c18237cde2749c10800000000000000
+      internalID: 2059397295189950918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 11_Game2_HelpPassengers_1
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 917
+        width: 58
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65701235fcc1ddb10800000000000000
+      internalID: 2007792685655590742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 11_Game2_HelpPassengers_2
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 930
+        width: 48
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d28b3ae2a19ddc530800000000000000
+      internalID: 3876993560710723629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 11_Game2_HelpPassengers_3
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 926
+        width: 37
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b47336eee5ee6fa0800000000000000
+      internalID: -5805450055406881613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 11_Game2_HelpPassengers_4
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 923
+        width: 13
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23664ba459b9a7c80800000000000000
+      internalID: -8324169895735171534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 11_Game2_HelpPassengers_5
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 913
+        width: 36
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cfdd5cd62e5d3930800000000000000
+      internalID: 4124556354740150215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 11_Game2_HelpPassengers_6
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 901
+        width: 14
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 776947b4e6e8deed0800000000000000
+      internalID: -2383092023445645705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 11_Game2_HelpPassengers_7
+      rect:
+        serializedVersion: 2
+        x: 765
+        y: 922
+        width: 34
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: facaf4398773bf0b0800000000000000
+      internalID: -5693896312872784721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 11_Game2_HelpPassengers_8
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 915
+        width: 21
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 614133ffb91996f60800000000000000
+      internalID: 8028107909952115734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 11_Game2_HelpPassengers_9
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 919
+        width: 38
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7fc46bb61318faf0800000000000000
+      internalID: -362518781649170562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 11_Game2_HelpPassengers_10
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 916
+        width: 23
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc1cff751ce268f70800000000000000
+      internalID: 9189083497636020685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 11_Game2_HelpPassengers_11
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 934
+        width: 38
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3f664d77cdde6600800000000000000
+      internalID: 463551660535738174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 11_Game2_HelpPassengers_12
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 907
+        width: 31
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a4b989eebbf264f0800000000000000
+      internalID: -836829783357016923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 11_Game2_HelpPassengers_13
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 901
+        width: 22
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7823e2caae2356b10800000000000000
+      internalID: 1974039995164275335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 11_Game2_HelpPassengers_14
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 902
+        width: 42
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b704463074dd34c10800000000000000
+      internalID: 2036714753570914427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 11_Game2_HelpPassengers_15
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 901
+        width: 14
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdfb44476b67a2fc0800000000000000
+      internalID: -3518869632829833249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 11_Game2_HelpPassengers_16
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 907
+        width: 36
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca31041860c2b5d90800000000000000
+      internalID: -7108039180424309844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 11_Game2_HelpPassengers_17
+      rect:
+        serializedVersion: 2
+        x: 1052
+        y: 901
+        width: 22
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08d5ed56d924a3010800000000000000
+      internalID: 1169320297042435456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 11_Game2_HelpPassengers_18
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 904
+        width: 58
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10e9a1392aee6c200800000000000000
+      internalID: 200109615484673537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 11_Game2_HelpPassengers_19
+      rect:
+        serializedVersion: 2
+        x: 1130
+        y: 917
+        width: 59
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcd77db275fde59f0800000000000000
+      internalID: -477698944964002355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 11_Game2_HelpPassengers_20
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 923
+        width: 58
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8edf54bcad5959770800000000000000
+      internalID: 8616958228989083112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 11_Game2_HelpPassengers_21
+      rect:
+        serializedVersion: 2
+        x: 1262
+        y: 907
+        width: 37
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c51a6b039f643eb10800000000000000
+      internalID: 2009527894815449436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 11_Game2_HelpPassengers_22
+      rect:
+        serializedVersion: 2
+        x: 1300
+        y: 901
+        width: 22
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6da337f56d9ccfb0800000000000000
+      internalID: -4626149655951725202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 11_Game2_HelpPassengers_23
+      rect:
+        serializedVersion: 2
+        x: 1326
+        y: 913
+        width: 12
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90673709e37dd68c0800000000000000
+      internalID: -4004307829951072759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 11_Game2_HelpPassengers_24
+      rect:
+        serializedVersion: 2
+        x: 1612
+        y: 873
+        width: 193
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f83af7170718bde70800000000000000
+      internalID: 9141042188619064207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 11_Game2_HelpPassengers_25
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 899
+        width: 47
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a39ddde70b7c2a540800000000000000
+      internalID: 5017792495700793658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 11_Game2_HelpPassengers_26
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 899
+        width: 46
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 025c3a68dd5649fa0800000000000000
+      internalID: -5794894818397928160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 11_Game2_HelpPassengers_27
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 899
+        width: 48
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d814d98e1f8aeb7f0800000000000000
+      internalID: -594852343823122035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 11_Game2_HelpPassengers_28
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 899
+        width: 47
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a026fc327a6f61ef0800000000000000
+      internalID: -137651540867456502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 11_Game2_HelpPassengers_29
+      rect:
+        serializedVersion: 2
+        x: 1136
+        y: 899
+        width: 47
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11aa8e0acb470c770800000000000000
+      internalID: 8629025239544146449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 11_Game2_HelpPassengers_30
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 899
+        width: 46
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f10790816a120f080800000000000000
+      internalID: -9155781045192658913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 11_Game2_HelpPassengers_31
+      rect:
+        serializedVersion: 2
+        x: 1325
+        y: 898
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93d9dad8e83d3af50800000000000000
+      internalID: 6891584464022773049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable: {}
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}
+  blockCollection:
+    blocks: []
+  references:
+    version: 2
+    RefIds: []

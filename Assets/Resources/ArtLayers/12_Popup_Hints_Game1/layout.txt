@@ -1,0 +1,5 @@
+#source	Assets/Resources/Art/Backgrounds/All sources/12_Popup_Hints_Game1.psd	5447315	639313216180000000
+Hint3_popup_Escalator	488	127	948	804	0
+Hint2_popup_WaitingForTrain	488	126	948	804	0
+Hint1_popup_PassingThroughCrowd	488	126	948	804	1
+Common_btn_OK	799	711	323	128	1

@@ -1,0 +1,4 @@
+#source	Assets/Resources/Art/Backgrounds/All sources/02_Popup_ParentNotice.psd	1931128	639313115180000000
+bg_Dim	0	0	1920	1080	1
+popup_ParentNotice	409	90	1102	880	1
+btn_OK	799	710	323	128	1

@@ -1,0 +1,114 @@
+
+Server arguments:
+  --memory-size 1073741824
+  --shared-postfix e56fe09f8ac9fbb59462b22d28c2faec
+  --working-directory Library/DataStore
+  --silent-console
+  --shutdown-grace 0
+  --client-process-check 0
+  --uds-log-file C:/Users/user/Desktop/My project/Logs/UDS-Service.log
+  --debug-log 2
+  -name
+  Unity.DataStore
+
+Initialising UDS system complete:
+  - System type: Service
+  - Resource namespace: e56fe09f8ac9fbb59462b22d28c2faec
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052576
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+Starting Unity Data Store Application
+[Error] Failed to remove data for hash 96978c8a109c3502a6644a2b5bfdf92a. Failure received from service
+0x00007ff66d7a9ad5 (Unity.DataStore) 
+0x00007ff66d7c3bfd (Unity.DataStore) uds_cleanup
+0x00007ff66d7b4d2a (Unity.DataStore) 
+0x00007ff66d7b5f19 (Unity.DataStore) 
+0x00007ff66d7870fb (Unity.DataStore) 
+0x00007ff66d786708 (Unity.DataStore) 
+0x00007ff66d7869e0 (Unity.DataStore) 
+0x00007ff66d782f3c (Unity.DataStore) 
+0x00007ff66d80843f (Unity.DataStore) uds_wait_handle_complete
+0x00007ffbecf2dda7 (KERNEL32) BaseThreadInitThunk
+0x00007ffbeddf9c5c (ntdll) RtlUserThreadStart
+
+[Error] Failed to remove data for hash 6cebc5d7331b13a8aac9df5af457faeb. Failure received from service
+0x00007ff66d7a9ad5 (Unity.DataStore) 
+0x00007ff66d7c3bfd (Unity.DataStore) uds_cleanup
+0x00007ff66d7b4d2a (Unity.DataStore) 
+0x00007ff66d7b5f19 (Unity.DataStore) 
+0x00007ff66d7870fb (Unity.DataStore) 
+0x00007ff66d786708 (Unity.DataStore) 
+0x00007ff66d7869e0 (Unity.DataStore) 
+0x00007ff66d782f3c (Unity.DataStore) 
+0x00007ff66d80843f (Unity.DataStore) uds_wait_handle_complete
+0x00007ffbecf2dda7 (KERNEL32) BaseThreadInitThunk
+0x00007ffbeddf9c5c (ntdll) RtlUserThreadStart
+
+[Error] Failed to remove data for hash 1bc82092aa0f1547e62526301c621afa. Failure received from service
+0x00007ff66d7a9ad5 (Unity.DataStore) 
+0x00007ff66d7c3bfd (Unity.DataStore) uds_cleanup
+0x00007ff66d7b4d2a (Unity.DataStore) 
+0x00007ff66d7b5f19 (Unity.DataStore) 
+0x00007ff66d7870fb (Unity.DataStore) 
+0x00007ff66d786708 (Unity.DataStore) 
+0x00007ff66d7869e0 (Unity.DataStore) 
+0x00007ff66d782f3c (Unity.DataStore) 
+0x00007ff66d80843f (Unity.DataStore) uds_wait_handle_complete
+0x00007ffbecf2dda7 (KERNEL32) BaseThreadInitThunk
+0x00007ffbeddf9c5c (ntdll) RtlUserThreadStart
+
+[Error] Failed to remove data for hash a13923d49593c9b627c0f98f6396b052. Failure received from service
+0x00007ff66d7a9ad5 (Unity.DataStore) 
+0x00007ff66d7c3bfd (Unity.DataStore) uds_cleanup
+0x00007ff66d7b4d2a (Unity.DataStore) 
+0x00007ff66d7b5f19 (Unity.DataStore) 
+0x00007ff66d7870fb (Unity.DataStore) 
+0x00007ff66d786708 (Unity.DataStore) 
+0x00007ff66d7869e0 (Unity.DataStore) 
+0x00007ff66d782f3c (Unity.DataStore) 
+0x00007ff66d80843f (Unity.DataStore) uds_wait_handle_complete
+0x00007ffbecf2dda7 (KERNEL32) BaseThreadInitThunk
+0x00007ffbeddf9c5c (ntdll) RtlUserThreadStart
+
+[Error] Failed to remove data for hash d74f53a13b3747115f3171814f294734. Failure received from service
+0x00007ff66d7a9ad5 (Unity.DataStore) 
+0x00007ff66d7c3bfd (Unity.DataStore) uds_cleanup
+0x00007ff66d7b4d2a (Unity.DataStore) 
+0x00007ff66d7b5f19 (Unity.DataStore) 
+0x00007ff66d7870fb (Unity.DataStore) 
+0x00007ff66d786708 (Unity.DataStore) 
+0x00007ff66d7869e0 (Unity.DataStore) 
+0x00007ff66d782f3c (Unity.DataStore) 
+0x00007ff66d80843f (Unity.DataStore) uds_wait_handle_complete
+0x00007ffbecf2dda7 (KERNEL32) BaseThreadInitThunk
+0x00007ffbeddf9c5c (ntdll) RtlUserThreadStart
+
+[Error] Failed to remove data for hash 96978c8a109c3502a6644a2b5bfdf92a. Failure received from service
+0x00007ff66d7a9ad5 (Unity.DataStore) 
+0x00007ff66d7c3bfd (Unity.DataStore) uds_cleanup
+0x00007ff66d7b4d2a (Unity.DataStore) 
+0x00007ff66d7b5f19 (Unity.DataStore) 
+0x00007ff66d7870fb (Unity.DataStore) 
+0x00007ff66d786708 (Unity.DataStore) 
+0x00007ff66d7869e0 (Unity.DataStore) 
+0x00007ff66d782f3c (Unity.DataStore) 
+0x00007ff66d80843f (Unity.DataStore) uds_wait_handle_complete
+0x00007ffbecf2dda7 (KERNEL32) BaseThreadInitThunk
+0x00007ffbeddf9c5c (ntdll) RtlUserThreadStart
+
+[Error] Failed to remove data for hash 96978c8a109c3502a6644a2b5bfdf92a. Failure received from service
+0x00007ff66d7a9ad5 (Unity.DataStore) 
+0x00007ff66d7c3bfd (Unity.DataStore) uds_cleanup
+0x00007ff66d7b4d2a (Unity.DataStore) 
+0x00007ff66d7b5f19 (Unity.DataStore) 
+0x00007ff66d7870fb (Unity.DataStore) 
+0x00007ff66d786708 (Unity.DataStore) 
+0x00007ff66d7869e0 (Unity.DataStore) 
+0x00007ff66d782f3c (Unity.DataStore) 
+0x00007ff66d80843f (Unity.DataStore) uds_wait_handle_complete
+0x00007ffbecf2dda7 (KERNEL32) BaseThreadInitThunk
+0x00007ffbeddf9c5c (ntdll) RtlUserThreadStart
+
+Unity Data Store Application Complete
+Shut down UDS service system complete
