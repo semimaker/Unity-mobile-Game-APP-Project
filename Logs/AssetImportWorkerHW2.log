@@ -1,0 +1,1020 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from 'trunk' branch; Version is '7000.0.0a12 (8751f7c83ed7) revision 8868343'; Using compiler version '195136248'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-user" at "2026-11-28T02:00:40.825655Z"
+OS: 'Windows 11  (10.0.26300) Core' Language: 'ko' Physical Memory: 16098 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-11-28T02:00:40Z
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\7000.0.0a12\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorkerHW2
+-projectPath
+C:/Users/user/Desktop/My project
+-logFile
+Logs/AssetImportWorkerHW2.log
+-srvPort
+55866
+-parentPid
+21776
+-analyticsCloudUserId
+14569831928381
+-analyticsCloudProjectId
+d4feda59-36c3-43a7-b33b-d2a07248fe87
+-analyticsLocalProjectId
+f9f00341e96afb343b6297dffc223903
+-editorAnalyticsEnabled
+1
+-cbmEditorLicense
+c5648f85955b112716001bd26b166d936185e069
+-cbmMachineId
+Fdy9AE3pibpZgBtejfaaaVw7knA=
+-licensingIpc
+LicenseClient-user
+-noDiagnosticSwitchPersistentStore
+-coreBusinessMetricsProcessGuid
+fa1297043cb1798428452f7501adf3fd
+-job-worker-count
+7
+-background-job-worker-count
+8
+-asset-garbage-collectors
+1
+-force-d3d12
+-name
+AssetImport
+Successfully changed project path to: C:/Users/user/Desktop/My project
+C:/Users/user/Desktop/My project
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-entities-archetype-allocator-budget=16777216"
+    "memorysetup-entities-query-allocator-budget=16777216"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [12848]  Target information:
+
+Player connection [12848]  * "[IP] 172.30.1.80 [Port] 0 [ProcessId] 22100 [Flags] 130 [Guid] 1070596685 [EditorId] 1070596685 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-51S2DBC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [12848] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [12848] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 7
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 31672, path: "C:/Program Files/WindowsApps/UnityTechnologies.UnityHub_4.0.2.65535_x64__2vrhnee42bhxm/app/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              b706743b2a8040bbbe98682fd8ef79c8
+  Correlation Id:          aad9ceea6fa696260b8b2b983df6dfbd
+  External correlation Id: 8583797868542518015
+  Machine Id:              Fdy9AE3pibpZgBtejfaaaVw7knA=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-user" (connect: 0.00s, validation: 0.00s, handshake: 0.13s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-user-notifications" at "2026-11-28T02:00:40.9555446Z"
+[Licensing::Module] Licensing Background thread has ended after 0.13s
+Library Redirect Path: Library/
+Initialising UDS system complete:
+  - System type: Client
+  - Resource namespace: e56fe09f8ac9fbb59462b22d28c2faec
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052576
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+  - Service connected: true
+  - Service working directory: Library/DataStore/
+Refreshing native plugins compatible for Editor in 30.97 ms, found 5 plugins.
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 7000.0.0a12 (8751f7c83ed7)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/7000.0.0a12/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/user/Desktop/My project/Assets
+Forcing GfxDevice: Direct3D 12
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.1]
+    Renderer:        Intel(R) Iris(R) Xe Graphics (ID=0xa7a0)
+    Vendor:          Intel
+    VRAM:            8049 MB
+    App VRAM Budget: 7390 MB
+    Driver:          32.0.101.5768
+    Unified Memory Architecture
+    Cache Coherent UMA
+Initialize CoreCLR
+Initialized ClrProfiler
+CodeReloadManager initialized
+Registering Unity assembly bundles:
+	C:/Program Files/Unity/Hub/Editor/7000.0.0a12/Editor/Data/Managed/UnityEngine/modules-assemblybundle.json
+	C:/Program Files/Unity/Hub/Editor/7000.0.0a12/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/assemblybundle.json
+	C:/Program Files/Unity/Hub/Editor/7000.0.0a12/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/modules-assemblybundle.json
+Begin MonoManager ReloadAssembly
+Loaded Assemblies : TypeCache.Refresh : performing complete scan for 1-st domain.
+Loaded Assemblies : TypeCache.Refresh : scanning 176 assemblies
+Loaded Assemblies : TypeCache.Refresh : initializing pseudo-attribute cache
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.Cecil'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.Cecil.Mdb'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.Cecil.Pdb'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.WindowsStandalone.Extensions'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.UmbraModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.ShaderPreprocessorModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.ShaderCompilationModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.ShaderBuildSettingsModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.GraphicsStateCollectionSerializerModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.GIModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.CoreBusinessMetricsModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.AssetComplianceModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.XRModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.VFXModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.UIElementsSamplesModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.UIAutomationModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.SpriteShapeModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.U2DModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.TextCoreTextEngineModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.TextCoreFontEngineModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.SpriteMaskModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.SketchUpModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.ShaderVariantAnalyserModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.SceneTemplateModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.SafeModeModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.GenericRemoteModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.PresetsUIModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.MediaModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.VideoModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.LightingModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.JobsProfilerModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.QuickInstallModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.GridModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.GraphViewModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.EmbreeModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.TilemapModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.DiagnosticsModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.ContentLoadModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.ClothModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.SceneViewModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.BuildProfileModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.BuildAnalysisModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.TerrainModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.TextRenderingModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.Physics2DModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.AIModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.AdaptivePerformanceModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.DeviceSimulatorModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.AccessibilityModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.VectorGraphicsModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.UIBuilderModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.UIToolkitAuthoringModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.AnimationWindowModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.PhysicsCore2DModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.TimelineFoundationModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.SmartStringsModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.PropertiesModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.ProjectAuditorModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.PhysicsModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.MathematicsModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.LocalizationRuntimeModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.UIElementsModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.GraphToolkitModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.MultiplayerModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.HierarchyModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.QuickSearchModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.PlayModeModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.EditorToolbarModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.GridAndSnapModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.UnityConnectModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.CommandStateObserverModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.BurstModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.AcceleratorClientModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.TreeModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.CoreModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.UpbUnityAllocModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.UmbraModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.TetgenModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.ShaderVariantAnalyticsModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.PhysicsBackendPhysXModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.HotReloadModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.GraphicsStateCollectionSerializerModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.GIModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.InputModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.XRModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.WindModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.VehiclesModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.UnityConsentModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.U2DRuntimeModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.SpriteShapeModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.TerrainPhysicsModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.StreamingModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.SpriteMaskModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.GameCenterModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.ScreenCaptureModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.VirtualTexturingModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.MetalFXModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.RenderAs2DModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.DirectorModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.ParticleSystemModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.NVIDIAModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.UnityWebRequestWWWModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.UnityWebRequestAudioModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.UnityWebRequestAssetBundleModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.UnityWebRequestTextureModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.LocalizationModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.IdentifiersModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.VideoModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.VFXModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.TerrainModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.TilemapModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.GridModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.CrashReportingModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.ClusterRendererModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.ClusterInputModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.ClothModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.AssetBundleModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.Physics2DModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.PerformanceReportingModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.UnityAnalyticsModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.AMDModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.UnityConnectModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.AdaptivePerformanceModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.SubsystemsModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.MarshallingModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.AndroidJNIModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.UnityAnalyticsCommonModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.PhysicsCore2DModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.TLSModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.TimelineFoundationModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.ScriptingReflectionModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.MultiplayerModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.LocalizationRuntimeModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.UnityWebRequestModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.SmartStringsModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.ContentLoadModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.HierarchyModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.EntitiesPropertiesModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.InsightsModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.UnityCurlModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.CommandStateObserverModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.DSPGraphModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.AudioModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.AIModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.VectorGraphicsModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.ImageConversionModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.UIElementsModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.JSONSerializeModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.UIModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.AnimationModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.InputForUIModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.PhysicsModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.HierarchyCoreModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.IMGUIModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.UICommonModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.InputLegacyModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.TextCoreTextEngineModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.TextCoreFontEngineModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.TextRenderingModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.AccessibilityModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.PropertiesModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.CoreModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.EntitiesModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.ManagedKernelModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.MathematicsModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.BurstModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.ScriptingModule'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.Private.Scripting'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.Scripting.ObjectTransfer'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.AcceleratorClient'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.AcceleratorClient.Bootstrap'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'acceleratorclientcore'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.Scripting'
+Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Net.Http'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Net.Http'
+Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Net.Primitives'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Net.Primitives'
+Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'Bee.BeeDriver2'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Bee.BeeDriver2'
+Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Net.Sockets'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Net.Sockets'
+Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Collections.NonGeneric'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Collections.NonGeneric'
+Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'ExCSS.Unity'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'ExCSS.Unity'
+Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Private.CoreLib'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Private.CoreLib'
+Loaded Assemblies : Dependency graph rebuilt
+Loaded Assemblies : TypeCache.Refresh : DONE! age = 0
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/7000.0.0a12/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.011718 seconds.
+TypeManager.Initialize took: 195ms
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 14569831928381-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Scripting: successfully reloaded assembly
+Domain Reload Profiling: 19424ms
+	BeginReloadAssembly (15984ms)
+		CreateAndSetChildDomain (3ms)
+	RebuildNativeTypeToScriptingClass (31ms)
+	initialDomainReloadingComplete (264ms)
+	LoadAllAssembliesAndSetupDomain (154ms)
+		LoadAssemblies (12811ms)
+		RebuildTransferFunctionScriptingTraits (7ms)
+		TypeCache.Refresh (2705ms)
+			TypeCache.ScanAssembly (2519ms)
+		AnalyzeDomain (2ms)
+	FinalizeReload (2991ms)
+		SetupLoadedEditorAssemblies (0ms)
+			SetLoadedEditorAssemblies (6ms)
+			BeforeProcessingInitializeOnLoad (218ms)
+			ProcessInitializeOnLoadAttributes (239ms)
+			ProcessInitializeOnLoadMethodAttributes (1493ms)
+	Serialization: 137ms
+		Read: 137ms, 3665746 bytes
+		Write: 0ms, 0 bytes
+Initializing Unity extensions:
+[Licensing::Client] Successfully resolved entitlement details
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+Assembly 'Packages/com.unity.collab-proxy/Lib/Editor/unityplastic.dll' has references that cannot be resolved, and may fail when it uses them:
+Unable to resolve reference 'Mono.Posix'. Is the assembly missing or incompatible with the current platform?
+Reference validation can be disabled in the Plugin Inspector.
+Loaded Assemblies : TypeCache.Refresh : partial scan of changed assemblies
+Loaded Assemblies : Detect changed : assembly 'Unity.Collections.LowLevel.ILSupport' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'UnityEditor.Graphs' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'UnityEditor.UI.Analytics' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.VisualStudio.Editor' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.VisualScripting.State.Editor' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.VisualScripting.Shared.Editor' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.VisualScripting.State' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.VisualScripting.SettingsProvider.Editor' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.VisualScripting.Flow.Editor' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.VisualScripting.DocCodeExamples' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.VisualScripting.Flow' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.VisualScripting.Antlr3.Runtime' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.VisualScripting.Core.Editor' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.VisualScripting.TextureAssets' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.VisualScripting.YamlDotNet' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.VisualScripting.IonicZip' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.VisualScripting.Core' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.U2D.Physics.Editor' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.U2D.Physics' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.Tutorials.Editor' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.Tutorials' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.Timeline.Editor' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.Timeline' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.TextMeshPro.Editor' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.TextMeshPro' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.Settings.Editor' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.Rider.Editor' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'JetBrains.Rider.PathLocator' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.RenderPipelines.Universal.Shaders' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.RenderPipelines.Universal.Editor' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.ShaderGraph.Editor' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.Searcher.Editor' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.ShaderGraph.Utilities' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.RenderPipelines.Universal.2D.Editor.Overrides' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.RenderPipelines.Core.ShaderLibrary' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.RenderPipelines.Core.Editor.Shared' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.RenderPipelines.Core.Editor' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.Rendering.LightTransport.Editor' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.PlasticSCM.Editor.Entities' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.PlasticSCM.Editor.Assistant' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.PathTracing.Editor' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.Mathematics' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.InternalAPIEngineBridge.RenderPipelines.Core.Editor' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.InternalAPIEngineBridge.007' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.InternalAPIEngineBridge.004' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.InternalAPIEditorBridge.ShaderGraph.Editor' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.InternalAPIEditorBridge.007' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.InputSystem.TestFramework' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.InputSystem.ForUI.Editor' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.InputSystem.ForUI' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.GraphAuthoring.Editor' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.Collections' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.CollabProxy.Editor' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.PlasticSCM.Editor' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'TextMateSharp.Grammars' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'TextMateSharp' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Onigwrap' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'unityplastic' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'log4net' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.Plastic.Antlr3.Runtime' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.Plastic.Newtonsoft.Json' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.Burst' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.2D.Tooling.Editor' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.2D.Tilemap.Extras.Editor' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.2D.Tilemap.Extras' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.2D.SpriteShape.Editor' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.2D.Psdimporter.Editor' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.2D.PixelPerfect.Editor' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.2D.PixelPerfect' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.2D.IK.Editor' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.2D.IK.Runtime' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.2D.Common.Path.Editor' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.2D.Aseprite.Editor' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.RenderPipelines.Universal.2D.Runtime' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.2D.SpriteShape.Runtime' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.2D.Tilemap.Editor' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.2D.Tilemap.Runtime' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.2D.Aseprite.Common' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.2D.Animation.Profiler.Editor' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.2D.Animation.Editor' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.2D.Triangulation.Runtime' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.2D.Common.Editor' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.InternalAPIEditorBridge.001' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.2D.Sprite.Editor' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.2D.Animation.Runtime' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.InternalAPIEngineBridge.001' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.2D.Animation.Profiler' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.RenderPipelines.Universal.Runtime' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.RenderPipelines.Universal.Config.Runtime' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.RenderPipelines.Core.Runtime.Shared' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.InternalAPIEngineBridge.RenderPipelines.Core.Runtime.Shared' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.SurfaceCache.Runtime' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.PathTracing.Runtime' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.UnifiedRayTracing.Runtime' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.InternalAPIEngineBridge.ObjectDispatcher.Runtime' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.RenderPipeline.Universal.ShaderLibrary' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.RenderPipelines.GPUDriven.Runtime' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.RenderPipelines.Core.Runtime' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.Profiling.Core' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'ScriptablePacker' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.2D.Common.Runtime' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'PsdPlugin' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'McpUnity.Editor.Tests' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'McpUnity.Editor' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.EditorCoroutines.Editor' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'websocket-sharp' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'MCPForUnity.Editor' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'UnityEditor.TestRunner' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'UnityEngine.TestRunner' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'nunit.framework' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'MCPForUnity.Runtime' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Newtonsoft.Json' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Assembly-CSharp-Editor' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Assembly-CSharp' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.InputSystem' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'UnityEditor.UI' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'UnityEngine.UI' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : detected 176 up-to-date assemblies and 118 non-up-to-date assemblies 
+Loaded Assemblies : Detect changed : AllLoadedAssembliesAreUnchanged = false
+Loaded Assemblies : Detect changed : KnownAssembliesAreExactlyTheSame = false
+Loaded Assemblies : TypeCache.Refresh : initializing pseudo-attribute cache
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.Collections.LowLevel.ILSupport'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.Graphs'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.UI.Analytics'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.VisualStudio.Editor'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.VisualScripting.State.Editor'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.VisualScripting.Shared.Editor'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.VisualScripting.State'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.VisualScripting.SettingsProvider.Editor'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.VisualScripting.Flow.Editor'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.VisualScripting.DocCodeExamples'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.VisualScripting.Flow'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.VisualScripting.Antlr3.Runtime'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.VisualScripting.Core.Editor'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.VisualScripting.TextureAssets'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.VisualScripting.YamlDotNet'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.VisualScripting.IonicZip'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.VisualScripting.Core'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.U2D.Physics.Editor'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.U2D.Physics'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.Tutorials.Editor'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.Tutorials'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.Timeline.Editor'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.Timeline'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.TextMeshPro.Editor'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.TextMeshPro'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.Settings.Editor'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.Rider.Editor'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'JetBrains.Rider.PathLocator'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.RenderPipelines.Universal.Shaders'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.RenderPipelines.Universal.Editor'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.ShaderGraph.Editor'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.Searcher.Editor'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.ShaderGraph.Utilities'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.RenderPipelines.Universal.2D.Editor.Overrides'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.RenderPipelines.Core.ShaderLibrary'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.RenderPipelines.Core.Editor.Shared'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.RenderPipelines.Core.Editor'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.Rendering.LightTransport.Editor'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.PlasticSCM.Editor.Entities'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.PlasticSCM.Editor.Assistant'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.PathTracing.Editor'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.Mathematics'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.InternalAPIEngineBridge.RenderPipelines.Core.Editor'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.InternalAPIEngineBridge.007'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.InternalAPIEngineBridge.004'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.InternalAPIEditorBridge.ShaderGraph.Editor'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.InternalAPIEditorBridge.007'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.InputSystem.TestFramework'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.InputSystem.ForUI.Editor'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.InputSystem.ForUI'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.GraphAuthoring.Editor'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.Collections'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.CollabProxy.Editor'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.PlasticSCM.Editor'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'TextMateSharp.Grammars'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'TextMateSharp'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Onigwrap'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'unityplastic'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'log4net'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.Plastic.Antlr3.Runtime'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.Plastic.Newtonsoft.Json'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.Burst'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.2D.Tooling.Editor'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.2D.Tilemap.Extras.Editor'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.2D.Tilemap.Extras'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.2D.SpriteShape.Editor'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.2D.Psdimporter.Editor'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.2D.PixelPerfect.Editor'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.2D.PixelPerfect'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.2D.IK.Editor'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.2D.IK.Runtime'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.2D.Common.Path.Editor'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.2D.Aseprite.Editor'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.RenderPipelines.Universal.2D.Runtime'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.2D.SpriteShape.Runtime'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.2D.Tilemap.Editor'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.2D.Tilemap.Runtime'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.2D.Aseprite.Common'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.2D.Animation.Profiler.Editor'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.2D.Animation.Editor'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.2D.Triangulation.Runtime'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.2D.Common.Editor'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.InternalAPIEditorBridge.001'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.2D.Sprite.Editor'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.2D.Animation.Runtime'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.InternalAPIEngineBridge.001'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.2D.Animation.Profiler'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.RenderPipelines.Universal.Runtime'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.RenderPipelines.Universal.Config.Runtime'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.RenderPipelines.Core.Runtime.Shared'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.InternalAPIEngineBridge.RenderPipelines.Core.Runtime.Shared'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.SurfaceCache.Runtime'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.PathTracing.Runtime'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.UnifiedRayTracing.Runtime'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.InternalAPIEngineBridge.ObjectDispatcher.Runtime'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.RenderPipeline.Universal.ShaderLibrary'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.RenderPipelines.GPUDriven.Runtime'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.RenderPipelines.Core.Runtime'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.Profiling.Core'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'ScriptablePacker'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.2D.Common.Runtime'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'PsdPlugin'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'McpUnity.Editor.Tests'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'McpUnity.Editor'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.EditorCoroutines.Editor'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'websocket-sharp'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'MCPForUnity.Editor'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.TestRunner'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.TestRunner'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'nunit.framework'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'MCPForUnity.Runtime'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Newtonsoft.Json'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Assembly-CSharp-Editor'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Assembly-CSharp'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.InputSystem'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.UI'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.UI'
+Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Security.Claims'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Security.Claims'
+Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Linq.Expressions'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Linq.Expressions'
+Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Net.WebClient'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Net.WebClient'
+Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Security.Cryptography'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Security.Cryptography'
+Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Runtime.Serialization.Formatters'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Runtime.Serialization.Formatters'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Net.Primitives'
+Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.ComponentModel'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.ComponentModel'
+Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.ComponentModel.TypeConverter'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.ComponentModel.TypeConverter'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Net.Sockets'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Collections.NonGeneric'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Private.CoreLib'
+Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.ComponentModel.Primitives'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.ComponentModel.Primitives'
+Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Collections.Specialized'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Collections.Specialized'
+Loaded Assemblies : Dependency graph rebuilt
+Loaded Assemblies : TypeCache.Refresh : DONE! age = 0
+1 assembly load context(s) were not unloaded after a domain reload. Objects that keep them alive can cause errors such as 'X cannot be cast to X'. Start the Editor with -enable-alc-leak-detection to report what keeps them alive.
+Out-of-process importers: 'AudioImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'ComputeShaderImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'FBXImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'Mesh3DSImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'NativeFormatImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'PrefabImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'RayTracingShaderImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'ShaderImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'TextScriptImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'TextureImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'TrueTypeFontImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'VideoClipImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'VisualEffectImporter' will import out-of-process when Parallel Import is enabled
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 14.24 ms, found 5 plugins.
+TypeManager.Initialize took: 206ms
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+Domain Reload Profiling: 30355ms
+	BeginReloadAssembly (24982ms)
+		DisableScriptedObjects (29ms)
+	RebuildNativeTypeToScriptingClass (25ms)
+	initialDomainReloadingComplete (394ms)
+	LoadAllAssembliesAndSetupDomain (637ms)
+		LoadAssemblies (22502ms)
+		RebuildTransferFunctionScriptingTraits (4ms)
+		TypeCache.Refresh (1591ms)
+			TypeCache.ScanAssembly (1546ms)
+		AnalyzeDomain (385ms)
+			BuildScriptInfoCaches (374ms)
+			ResolveRequiredComponents (4ms)
+	FinalizeReload (4318ms)
+		SetupLoadedEditorAssemblies (0ms)
+			SetLoadedEditorAssemblies (3ms)
+			BeforeProcessingInitializeOnLoad (86ms)
+			ProcessInitializeOnLoadAttributes (2520ms)
+			ProcessInitializeOnLoadMethodAttributes (286ms)
+			AfterProcessingInitializeOnLoad (20ms)
+		AwakeInstancesAfterBackupRestoration (29ms)
+	Serialization: 528ms
+		Read: 439ms, 7960891 bytes
+		Write: 89ms, 146903 bytes
+AcceleratorClientConnectionCallback - disconnected - :0
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.03 seconds
+Refreshing native plugins compatible for Editor in 3.88 ms, found 5 plugins.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 8121 unused Assets / (5.8 MB). Loaded Objects now: 9193.
+Memory consumption went from 228.0 MB to 222.2 MB.
+Total: 27.493100 ms (FindLiveObjects: 0.909800 ms CreateObjectMapping: 0.479200 ms MarkObjects: 22.436500 ms  DeleteObjects: 3.355100 ms)
+
+Curl error 23: Failure writing output to destination, passed 293 returned 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-28T02:01:43.6673852Z
+  Time since last request: 396817.31525400001556 seconds.
+  importAddress: GUID: 1dc45d77786515c4e9c39990941dcf27 - Path: Assets/Resources/Art/Backgrounds/Hint/Hint.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 1dc45d77786515c4e9c39990941dcf27 - Path: Assets/Resources/Art/Backgrounds/Hint/Hint.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 1dc45d77786515c4e9c39990941dcf27' -> (Import Result ID: '21bd04d06eb30c886166ef29ca0fe4b9') in 0.229 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e5dacd1aabdd13a3180a6c835e4f1bc1 DependenciesID=7950ad0abc246ec5a2b22153e7df1196 StaticDependenciesID=c57a7e7967f38443d7c9001664c10123 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-28T02:01:50.8918188Z
+  Time since last request: 6.9725697 seconds.
+  importAddress: GUID: 45ec9df92cd43e645a32cd7f2df98581 - Path: Assets/Resources/Art/Backgrounds/5. Hint - Importer: PreviewImporter
+Importing 'GUID: 45ec9df92cd43e645a32cd7f2df98581 - Path: Assets/Resources/Art/Backgrounds/5. Hint - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 45ec9df92cd43e645a32cd7f2df98581' -> (Import Result ID: '70274a048a548b6bc42e8bc55f4a303e') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=338431db5a1d36976310252d373ad672 DependenciesID=eb67effb824b168a526691a8e0b0fef1 StaticDependenciesID=70f5d9ba91113730d145dbb64d06fd13 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-28T02:01:51.8669004Z
+  Time since last request: 0.9381558 seconds.
+  importAddress: GUID: 1dc45d77786515c4e9c39990941dcf27 - Path: Assets/Resources/Art/Backgrounds/5. Hint/Hint.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 1dc45d77786515c4e9c39990941dcf27 - Path: Assets/Resources/Art/Backgrounds/5. Hint/Hint.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 1dc45d77786515c4e9c39990941dcf27' -> (Import Result ID: 'bfae97fe9d51b620e71cdd4306141b27') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1353160e6cb2ba4ea44eb726a3408205 DependenciesID=3b21775040753d4e2f99d005ee3b7361 StaticDependenciesID=c57a7e7967f38443d7c9001664c10123 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-28T02:01:51.8993665Z
+  Time since last request: 0.0022531 seconds.
+  importAddress: GUID: 87b2b5519b037ae4587486cd2f03ebbd - Path: Assets/Resources/Art/Backgrounds/5. Hint/02_Popup_ParentNotice.psd - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 87b2b5519b037ae4587486cd2f03ebbd - Path: Assets/Resources/Art/Backgrounds/5. Hint/02_Popup_ParentNotice.psd - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 87b2b5519b037ae4587486cd2f03ebbd' -> (Import Result ID: '00b97b3fcc78c2a7234c62cd754865ed') in 0.124 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=32474ffec813885143dcea9a22f5225b DependenciesID=df6b9e624d0cbea521fbe6299beb1c56 StaticDependenciesID=1f7b62f91fa6b7145e8948eef4c7bafe 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-28T02:01:58.05178Z
+  Time since last request: 6.0037433 seconds.
+  importAddress: GUID: 112a072525b0f7447ac193c2b895e53b - Path: Assets/Resources/Art/Backgrounds/1.Start/1.Start.unity - Importer: PreviewImporter
+Importing 'GUID: 112a072525b0f7447ac193c2b895e53b - Path: Assets/Resources/Art/Backgrounds/1.Start/1.Start.unity - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 112a072525b0f7447ac193c2b895e53b' -> (Import Result ID: '1edd0068d87f0077c880fbbe28f19265') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=59e68fd51a70d68200908638a9260c76 DependenciesID=3ae6334c1a6b147dba9cd1bd151e4093 StaticDependenciesID=11c804fba5e1ab2cfb3092b1940dd93a 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 3.86 ms, found 5 plugins.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 16 unused Assets / (2.7 MB). Loaded Objects now: 9195.
+Memory consumption went from 215.2 MB to 212.5 MB.
+Total: 26.214200 ms (FindLiveObjects: 0.960200 ms CreateObjectMapping: 0.247600 ms MarkObjects: 23.949600 ms  DeleteObjects: 0.542100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-28T02:03:09.1087892Z
+  Time since last request: 71.0402757 seconds.
+  importAddress: GUID: 5d50863dc9a350143ad287faf9e1c856 - Path: Assets/Resources/ArtIndex.txt - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 5d50863dc9a350143ad287faf9e1c856 - Path: Assets/Resources/ArtIndex.txt - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 5d50863dc9a350143ad287faf9e1c856' -> (Import Result ID: 'c77ca95001f04725d746ce7114a087bb') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c98d4e18f346016718985d6d49fc61f5 DependenciesID=d8751890ce8b2279b60ee2bd358d2460 StaticDependenciesID=3c376b85d6284ad363f3bf18921cd4a4 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 5.34 ms, found 5 plugins.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 16 unused Assets / (2.7 MB). Loaded Objects now: 9195.
+Memory consumption went from 217.3 MB to 214.6 MB.
+Total: 22.540100 ms (FindLiveObjects: 1.031700 ms CreateObjectMapping: 0.302700 ms MarkObjects: 20.633900 ms  DeleteObjects: 0.368500 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-28T02:03:23.8644427Z
+  Time since last request: 14.7307493 seconds.
+  importAddress: GUID: 112a072525b0f7447ac193c2b895e53b - Path: Assets/Resources/Art/Backgrounds/1.Start/1.Start.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 112a072525b0f7447ac193c2b895e53b - Path: Assets/Resources/Art/Backgrounds/1.Start/1.Start.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 112a072525b0f7447ac193c2b895e53b' -> (Import Result ID: '2929b4c2318449833d59702b8281d5db') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=006c676b2ca852cac99ea54109ae00a5 DependenciesID=73943834b92703b81b37686233196650 StaticDependenciesID=56af4ebde1b54d3dd689c0b85527b48c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+Assembly 'Packages/com.unity.collab-proxy/Lib/Editor/unityplastic.dll' has references that cannot be resolved, and may fail when it uses them:
+Unable to resolve reference 'Mono.Posix'. Is the assembly missing or incompatible with the current platform?
+Reference validation can be disabled in the Plugin Inspector.
+Loaded Assemblies : TypeCache.Refresh : partial scan of changed assemblies
+Loaded Assemblies : Detect changed : assembly 'Assembly-CSharp-Editor' is NOT up-to-date due to it is CHANGED
+Loaded Assemblies : Detect changed : assembly 'Assembly-CSharp' is NOT up-to-date due to it is CHANGED
+Loaded Assemblies : Detect changed : assembly 'Assembly-CSharp-Editor' marked not up-to-date due to DEPENDS ON CHANGED assembly 'Assembly-CSharp'
+Loaded Assemblies : Detect changed : detected 292 up-to-date assemblies and 3 non-up-to-date assemblies 
+Loaded Assemblies : Detect changed : AllLoadedAssembliesAreUnchanged = false
+Loaded Assemblies : Detect changed : KnownAssembliesAreExactlyTheSame = false
+Loaded Assemblies : TypeCache.Refresh : initializing pseudo-attribute cache
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Assembly-CSharp-Editor'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Assembly-CSharp'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Private.CoreLib'
+Loaded Assemblies : Dependency graph rebuilt
+Loaded Assemblies : TypeCache.Refresh : DONE! age = 0
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 5.80 ms, found 5 plugins.
+TypeManager.Initialize took: 263ms
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+Domain Reload Profiling: 26724ms
+	BeginReloadAssembly (21287ms)
+		DisableScriptedObjects (65ms)
+	RebuildNativeTypeToScriptingClass (19ms)
+	initialDomainReloadingComplete (310ms)
+	LoadAllAssembliesAndSetupDomain (1195ms)
+		LoadAssemblies (20405ms)
+		RebuildTransferFunctionScriptingTraits (4ms)
+		TypeCache.Refresh (18ms)
+			TypeCache.ScanAssembly (5ms)
+		AnalyzeDomain (898ms)
+			BuildScriptInfoCaches (873ms)
+			ResolveRequiredComponents (7ms)
+	FinalizeReload (3912ms)
+		SetupLoadedEditorAssemblies (0ms)
+			SetLoadedEditorAssemblies (3ms)
+			BeforeProcessingInitializeOnLoad (195ms)
+			ProcessInitializeOnLoadAttributes (2159ms)
+			ProcessInitializeOnLoadMethodAttributes (81ms)
+			AfterProcessingInitializeOnLoad (31ms)
+			EditorAssembliesLoaded (3ms)
+		AwakeInstancesAfterBackupRestoration (99ms)
+	Serialization: 382ms
+		Read: 346ms, 297940 bytes
+		Write: 35ms, 298471 bytes
+Refreshing native plugins compatible for Editor in 10.27 ms, found 5 plugins.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 8119 unused Assets / (4.8 MB). Loaded Objects now: 9198.
+Memory consumption went from 235.7 MB to 230.8 MB.
+Total: 36.014200 ms (FindLiveObjects: 1.086200 ms CreateObjectMapping: 0.738500 ms MarkObjects: 31.423700 ms  DeleteObjects: 2.531900 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-28T02:07:22.2915555Z
+  Time since last request: 238.4068383 seconds.
+  importAddress: GUID: f1fd002c7cfbf9346aa4dd92248ad7f3 - Path: Assets/Resources/Art/Backgrounds/2.들어가기 전 메세지/2.들어가기 전 메세지.unity - Importer: PreviewImporter
+Importing 'GUID: f1fd002c7cfbf9346aa4dd92248ad7f3 - Path: Assets/Resources/Art/Backgrounds/2.들어가기 전 메세지/2.들어가기 전 메세지.unity - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f1fd002c7cfbf9346aa4dd92248ad7f3' -> (Import Result ID: '9f9bfce025c2c0aee32b7dbe588c1a02') in 0.012 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d86d3713fb9b32d062cfd54c1b203538 DependenciesID=fd5ed05021738706e2cbce2b2e5e1853 StaticDependenciesID=a5a4664a86b3062cfc7ed44a0ec07217 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 3.86 ms, found 5 plugins.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 16 unused Assets / (2.6 MB). Loaded Objects now: 9198.
+Memory consumption went from 224.8 MB to 222.2 MB.
+Total: 28.425700 ms (FindLiveObjects: 0.699200 ms CreateObjectMapping: 0.204700 ms MarkObjects: 26.708300 ms  DeleteObjects: 0.421700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 3.28 ms, found 5 plugins.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 16 unused Assets / (2.8 MB). Loaded Objects now: 9198.
+Memory consumption went from 226.9 MB to 224.1 MB.
+Total: 22.890400 ms (FindLiveObjects: 0.409300 ms CreateObjectMapping: 0.151300 ms MarkObjects: 21.718600 ms  DeleteObjects: 0.416700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-28T02:09:32.6036273Z
+  Time since last request: 130.2827814 seconds.
+  importAddress: GUID: cfc21d18185090c40844eca9c45cb757 - Path: Assets/Resources/Art/Backgrounds/2.들어가기 전 메세지/06_Story_Dialogue.psd - Importer: PreviewImporter
+Importing 'GUID: cfc21d18185090c40844eca9c45cb757 - Path: Assets/Resources/Art/Backgrounds/2.들어가기 전 메세지/06_Story_Dialogue.psd - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: cfc21d18185090c40844eca9c45cb757' -> (Import Result ID: '31925ca643eff5d3c7dffc9bd4ffd185') in 0.197 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=79e1eb648af79c6e1acb57c37b4f083f DependenciesID=b9bea905a472e00d0908abcd956ceeb9 StaticDependenciesID=d159809c087024795c1c228a2cd1ae16 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 13.18 ms, found 5 plugins.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 16 unused Assets / (2.7 MB). Loaded Objects now: 9204.
+Memory consumption went from 223.2 MB to 220.4 MB.
+Total: 42.733200 ms (FindLiveObjects: 1.293800 ms CreateObjectMapping: 0.415500 ms MarkObjects: 39.892600 ms  DeleteObjects: 0.758300 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-28T02:11:03.8450256Z
+  Time since last request: 91.0246068 seconds.
+  importAddress: GUID: 1bbd655c2cb71b04f80a54c5ef8e66f9 - Path: Assets/Resources/Art/Backgrounds/All sources - Importer: PreviewImporter
+Importing 'GUID: 1bbd655c2cb71b04f80a54c5ef8e66f9 - Path: Assets/Resources/Art/Backgrounds/All sources - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 1bbd655c2cb71b04f80a54c5ef8e66f9' -> (Import Result ID: '156e6eef8df21dfd69b316baee1e1ee2') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e55302fa3b7b7a93106dce77bb8236f8 DependenciesID=90f3d0542bc4681b8a213e828abe54c3 StaticDependenciesID=f004cb05364cab3c7d330a1c277405bb 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-28T02:11:03.8994699Z
+  Time since last request: 0.0359066 seconds.
+  importAddress: GUID: 000ef888f7063be49a972a8c12ff477f - Path: Assets/Resources/Art/Backgrounds/All sources/01_Start.psd - Importer: PreviewImporter
+Importing 'GUID: 000ef888f7063be49a972a8c12ff477f - Path: Assets/Resources/Art/Backgrounds/All sources/01_Start.psd - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 000ef888f7063be49a972a8c12ff477f' -> (Import Result ID: '2220334bb2cdbfb66f031802424bbd2c') in 0.029 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4f824978205aa1f4059d213754200f46 DependenciesID=49e816657257350696a9675e48a9ed39 StaticDependenciesID=b8e44878d1177cd5a4b2e233abcf6b48 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-28T02:11:03.9693253Z
+  Time since last request: 0.0017245 seconds.
+  importAddress: GUID: c499d238119d3594ab0ffd43b24a89cc - Path: Assets/Resources/Art/Backgrounds/All sources/12_Popup_Hints_Game1.psd - Importer: PreviewImporter
+Importing 'GUID: c499d238119d3594ab0ffd43b24a89cc - Path: Assets/Resources/Art/Backgrounds/All sources/12_Popup_Hints_Game1.psd - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: c499d238119d3594ab0ffd43b24a89cc' -> (Import Result ID: '9a95561209edd8ef14d02a877a7fc787') in 0.030 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e5d31526a3998f78cb4e005817ca4f76 DependenciesID=f59f9478f22422d29f60ad25d1951700 StaticDependenciesID=c6e970d109fc345d7abc74ce6ee9d106 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-28T02:11:04.0318197Z
+  Time since last request: 0.0040486 seconds.
+  importAddress: GUID: 728a25462b58a104a8ef8dc306e600b3 - Path: Assets/Resources/Art/Backgrounds/All sources/06_Story_Dialogue.psd - Importer: PreviewImporter
+Importing 'GUID: 728a25462b58a104a8ef8dc306e600b3 - Path: Assets/Resources/Art/Backgrounds/All sources/06_Story_Dialogue.psd - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 728a25462b58a104a8ef8dc306e600b3' -> (Import Result ID: 'b41ad89b54a4340bedcf3b838bc752a7') in 0.022 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cac0b1ea993d8d7364f641339c30a769 DependenciesID=c61645ad082f50d45c2118cebf9d8be4 StaticDependenciesID=0953157a535d9be1f5e0e09402871d03 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-28T02:11:04.0806282Z
+  Time since last request: 0.0014084 seconds.
+  importAddress: GUID: a9df98838e45f2b4a8761064d0fcd9c9 - Path: Assets/Resources/Art/Backgrounds/All sources/10_Game1_FindDanger.psd - Importer: PreviewImporter
+Importing 'GUID: a9df98838e45f2b4a8761064d0fcd9c9 - Path: Assets/Resources/Art/Backgrounds/All sources/10_Game1_FindDanger.psd - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: a9df98838e45f2b4a8761064d0fcd9c9' -> (Import Result ID: '014c3e1d4f1373a26521bb2c3b1dbcba') in 0.037 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a3d92c87055b9e4847efecaa124eda56 DependenciesID=66b6565dc0b116f94d3f118efadc4cf6 StaticDependenciesID=fa54cbe408764617e73ec1a1aa05658c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-28T02:11:04.1628767Z
+  Time since last request: 0.0096906 seconds.
+  importAddress: GUID: 05c17232d3438804b8c577c8a4c87481 - Path: Assets/Resources/Art/Backgrounds/All sources/13_Popup_Results_Game2.psd - Importer: PreviewImporter
+Importing 'GUID: 05c17232d3438804b8c577c8a4c87481 - Path: Assets/Resources/Art/Backgrounds/All sources/13_Popup_Results_Game2.psd - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 05c17232d3438804b8c577c8a4c87481' -> (Import Result ID: '493de9acf7ab54ed57d46e8499f5724c') in 0.027 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=16cbbaf26efe803aa4e9f07e4b9050c5 DependenciesID=05c0be57f8e327adc212d6c1a77fb4ba StaticDependenciesID=fdfe4d6f35972dfd394441292db66134 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-28T02:11:04.2285889Z
+  Time since last request: 0.0039473 seconds.
+  importAddress: GUID: ed06b5e2e1d8ca64faf48c2123677397 - Path: Assets/Resources/Art/Backgrounds/All sources/07_Map_Popup_DetectiveGuide.psd - Importer: PreviewImporter
+Importing 'GUID: ed06b5e2e1d8ca64faf48c2123677397 - Path: Assets/Resources/Art/Backgrounds/All sources/07_Map_Popup_DetectiveGuide.psd - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: ed06b5e2e1d8ca64faf48c2123677397' -> (Import Result ID: '82dcfed50f57bbc4065f0077e8e7cc40') in 0.022 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cc556318ffd021625aafafe745a9bd94 DependenciesID=289bae1845cefa92fb95d2b051fa4ab4 StaticDependenciesID=f9ac47428ef96b7631afaa79ba405fc9 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-28T02:11:04.293001Z
+  Time since last request: 0.0027539 seconds.
+  importAddress: GUID: cef57d511aca790418e13b5db81cdeda - Path: Assets/Resources/Art/Backgrounds/All sources/03_CharacterSelect.psd - Importer: PreviewImporter
+Importing 'GUID: cef57d511aca790418e13b5db81cdeda - Path: Assets/Resources/Art/Backgrounds/All sources/03_CharacterSelect.psd - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: cef57d511aca790418e13b5db81cdeda' -> (Import Result ID: 'f94f82a79cee487960994e8bcc26806c') in 0.033 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=40997572e45a4a53c05806d77e2fc1f8 DependenciesID=c6b14f2f65d0085e1e417c21b1fcc7d5 StaticDependenciesID=6e18418195d69f033db2af103915db27 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-28T02:11:04.3577615Z
+  Time since last request: 0.0043421 seconds.
+  importAddress: GUID: fa729ac9e89195f42a028026a75b201c - Path: Assets/Resources/Art/Backgrounds/All sources/08_Map.psd - Importer: PreviewImporter
+Importing 'GUID: fa729ac9e89195f42a028026a75b201c - Path: Assets/Resources/Art/Backgrounds/All sources/08_Map.psd - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: fa729ac9e89195f42a028026a75b201c' -> (Import Result ID: '9774952cf464035a98d9ac2e527be628') in 0.028 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=924e8dfdb74c89ff86cac165b6af2995 DependenciesID=86c248ea271193cff4df8e00b156f07c StaticDependenciesID=c3eb48cb1784ccd8607090e9ac2afb97 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-28T02:11:04.4338899Z
+  Time since last request: 0.0032812 seconds.
+  importAddress: GUID: 8a7a3f26beaac4a4abab8aface8b487f - Path: Assets/Resources/Art/Backgrounds/All sources/13_Popup_Results_Game1.psd - Importer: PreviewImporter
+Importing 'GUID: 8a7a3f26beaac4a4abab8aface8b487f - Path: Assets/Resources/Art/Backgrounds/All sources/13_Popup_Results_Game1.psd - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8a7a3f26beaac4a4abab8aface8b487f' -> (Import Result ID: 'b5bbfa3b7df28979de26ebba94c09147') in 0.026 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ee55c2416a785de6604d61a23564fa79 DependenciesID=2407d093beaf186a9372b8457465c4d0 StaticDependenciesID=4f68ebf2edf7e88ca6cb79b409ab8c37 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-28T02:11:04.4916112Z
+  Time since last request: 0.003449 seconds.
+  importAddress: GUID: 6be4a6dddd0e97d4f84ae8ce4a52e0b7 - Path: Assets/Resources/Art/Backgrounds/All sources/12_Popup_Hints_Game2.psd - Importer: PreviewImporter
+Importing 'GUID: 6be4a6dddd0e97d4f84ae8ce4a52e0b7 - Path: Assets/Resources/Art/Backgrounds/All sources/12_Popup_Hints_Game2.psd - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 6be4a6dddd0e97d4f84ae8ce4a52e0b7' -> (Import Result ID: '4acc304f9026f2015fd48750da2b3ac6') in 0.024 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3bd9f4247b3180a09d93e0b900aef61c DependenciesID=64471feccb1bdefa7a4cdfa4d12e56ce StaticDependenciesID=eb079e731b8c2ae5909b0845b7ee7458 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AcceleratorClientConnectionCallback - disconnected - :0
+AssetImportWorker is now disconnected from the server
+Process exiting
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0
