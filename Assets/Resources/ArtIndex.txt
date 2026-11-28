@@ -1,0 +1,36 @@
+Art/Backgrounds/05_Popup_QuitConfirm
+Art/Backgrounds/1.Start/01_Start
+Art/Backgrounds/1.Start/MainPage
+Art/Backgrounds/2.들어가기 전 메세지/02_Popup_ParentNotice
+Art/Backgrounds/2.들어가기 전 메세지/03_CharacterSelect
+Art/Backgrounds/2.들어가기 전 메세지/04_Popup_RegionSelect
+Art/Backgrounds/2.들어가기 전 메세지/05_Popup_QuitConfirm
+Art/Backgrounds/2.들어가기 전 메세지/06_Story_Dialogue
+Art/Backgrounds/2.들어가기 전 메세지/07_Map_Popup_DetectiveGuide
+Art/Backgrounds/2.들어가기 전 메세지/08_Map
+Art/Backgrounds/3.Main map/06_Story_Dialogue
+Art/Backgrounds/3.Main map/08_Map
+Art/Backgrounds/3.Main map/09_Popup_StageSelect
+Art/Backgrounds/3.Main map/10_Game1_FindDanger
+Art/Backgrounds/3.Main map/11_Game2_HelpPassengers
+Art/Backgrounds/4.last message/13_Popup_Results_Game1 1
+Art/Backgrounds/4.last message/13_Popup_Results_Game2
+Art/Backgrounds/All sources/01_Start
+Art/Backgrounds/All sources/02_Popup_ParentNotice
+Art/Backgrounds/All sources/03_CharacterSelect
+Art/Backgrounds/All sources/04_Popup_RegionSelect
+Art/Backgrounds/All sources/05_Popup_QuitConfirm
+Art/Backgrounds/All sources/06_Story_Dialogue
+Art/Backgrounds/All sources/07_Map_Popup_DetectiveGuide
+Art/Backgrounds/All sources/08_Map
+Art/Backgrounds/All sources/09_Popup_StageSelect
+Art/Backgrounds/All sources/10_Game1_FindDanger
+Art/Backgrounds/All sources/11_Game2_HelpPassengers
+Art/Backgrounds/All sources/12_Popup_Hints_Game1
+Art/Backgrounds/All sources/12_Popup_Hints_Game2
+Art/Backgrounds/All sources/13_Popup_Results_Game1
+Art/Backgrounds/All sources/13_Popup_Results_Game2
+Art/Characters/Detective0
+Art/Characters/Detective1
+Art/Characters/Detective2
+Art/Characters/MainPage
