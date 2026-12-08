@@ -1,0 +1,25 @@
+#source	Assets/Claude Game/Game/Characters/03_CharacterSelect_Sparkle.psd	4530327	639316207900000000
+Face_txt_Bright	921	580	147	40	1
+Shadow	223	895	317	75	1
+Sparkle_Leg_L	304	834	77	105	1
+Sparkle_Leg_R	386	834	77	105	1
+Sparkle_Arm_L	264	737	68	94	1
+Sparkle_Arm_R	435	737	68	94	1
+Sparkle_Body	301	763	165	107	1
+Sparkle_Cape	263	697	241	98	1
+Sparkle_Collar	315	685	137	51	1
+Sparkle_Hair_Back	213	437	341	248	1
+Sparkle_Ear_R	469	579	67	67	1
+Sparkle_Face	273	482	221	205	1
+Sparkle_Ear_L	231	579	67	67	1
+Sparkle_Brow_L	301	548	49	17	1
+Sparkle_Brow_R	417	548	48	17	1
+Sparkle_Eye_L	296	570	74	64	1
+Sparkle_Eye_R	396	570	75	64	1
+Sparkle_Hair_Front	257	463	254	93	1
+Sparkle_Nose	376	622	15	11	1
+Sparkle_Mouth	354	639	59	27	1
+Sparkle_Cheek_L	290	639	41	14	1
+Sparkle_Cheek_R	436	639	41	14	1
+Sparkle_Hat_Base	241	405	280	117	1
+Sparkle_Hat_Bow	340	372	122	50	1

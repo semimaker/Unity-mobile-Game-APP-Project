@@ -1,5 +1,0 @@
-#source	Assets/Resources/Art/Backgrounds/All sources/05_Popup_QuitConfirm.psd	1893098	639313115160000000
-bg_Dim	0	0	1920	1080	1
-popup_QuitConfirm	409	90	1102	880	1
-btn_Quit	622	710	323	128	1
-btn_Continue	962	710	323	128	1

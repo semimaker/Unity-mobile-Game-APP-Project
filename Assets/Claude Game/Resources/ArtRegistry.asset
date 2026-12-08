@@ -1,0 +1,879 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ad236c0b9e1227a40b53bb445cdc127b, type: 3}
+  m_Name: ArtRegistry
+  m_EditorClassIdentifier: Assembly-CSharp::ArtRegistry
+  entries:
+  - path: Art/Game/Characters/Detective0
+    asset: {fileID: 2800000, guid: 07f891c6006b7d0478b7ec7e29c14824, type: 3}
+  - path: Art/Game/Characters/Detective1
+    asset: {fileID: 2800000, guid: cc0fef46fbaf261408aad08aa345dc75, type: 3}
+  - path: Art/Game/Characters/Detective2
+    asset: {fileID: 2800000, guid: 4c691ea899d7f7b43964efbdad89f5a3, type: 3}
+  - path: Art/Game/Characters/MainPage
+    asset: {fileID: 2800000, guid: 7645062c7c972fd40bb46809c7b53af6, type: 3}
+  - path: Art/Game/Characters/detectors
+    asset: {fileID: 2800000, guid: ff4f5d8b9a880c949bf52af81b5a77b2, type: 3}
+  - path: Art/Game/Game map/Platform One/Game2_TitleRibbon
+    asset: {fileID: 2800000, guid: d78c4cc8cc928e847af15c39315fd1c0, type: 3}
+  - path: Art/Game/Game map/Platform two/Game1_EscalatorFront
+    asset: {fileID: 2800000, guid: 0edb3ab793c779a4fbcc6b412b12ad3b, type: 3}
+  - path: Art/Game/Main Page/MapDeco/Map_DecoPatch
+    asset: {fileID: 2800000, guid: a74b68f4515a3dc4c9149c3044fe2ae4, type: 3}
+  - path: Art/Game/Main Page/MapDeco/Map_Deco_BarrierN
+    asset: {fileID: 2800000, guid: 1fdf699bad4837647b96bcc5dc2a328f, type: 3}
+  - path: Art/Game/Main Page/MapDeco/Map_Deco_BarrierN_Patch
+    asset: {fileID: 2800000, guid: 90a7e49aa702fb8419244c3c6fc0510e, type: 3}
+  - path: Art/Game/Main Page/MapDeco/Map_Deco_BarrierS
+    asset: {fileID: 2800000, guid: e45cb2dc7dc40194d88625f3525b04fa, type: 3}
+  - path: Art/Game/Main Page/MapDeco/Map_Deco_BarrierS_Patch
+    asset: {fileID: 2800000, guid: 634e00acf320edc449eb23eb4d891c4c, type: 3}
+  - path: Art/Game/Main Page/MapDeco/Map_Deco_Bush1
+    asset: {fileID: 2800000, guid: a5f8e25526d49b4428436b3a29624dd5, type: 3}
+  - path: Art/Game/Main Page/MapDeco/Map_Deco_Bush2
+    asset: {fileID: 2800000, guid: ab53e8ccce5a0ac4c9180914624e93ff, type: 3}
+  - path: Art/Game/Main Page/MapDeco/Map_Deco_Bush3
+    asset: {fileID: 2800000, guid: 9ac8d3ee78c1f254b832c9bfd72c2fde, type: 3}
+  - path: Art/Game/Main Page/MapDeco/Map_Deco_Bush4
+    asset: {fileID: 2800000, guid: 0403a9c613c6fab4baae706b6c9c8edb, type: 3}
+  - path: Art/Game/Main Page/MapDeco/Map_Deco_Bush5
+    asset: {fileID: 2800000, guid: fc904868fcb142c4ea1d94990e7b83fc, type: 3}
+  - path: Art/Game/Main Page/MapDeco/Map_Deco_Bush6
+    asset: {fileID: 2800000, guid: f4d4de9130385de4ab2d049c82b4cbfa, type: 3}
+  - path: Art/Game/Main Page/MapDeco/Map_Deco_Bush7
+    asset: {fileID: 2800000, guid: fe71bf147f6d623438186427b14837de, type: 3}
+  - path: Art/Game/Main Page/MapDeco/Map_Deco_Flower1
+    asset: {fileID: 2800000, guid: 88ea2a7e549182541add4e8299e9ad41, type: 3}
+  - path: Art/Game/Main Page/MapDeco/Map_Deco_Flower2
+    asset: {fileID: 2800000, guid: 3f2d05d389f60ca4999d46bc1d45206b, type: 3}
+  - path: Art/Game/Main Page/MapDeco/Map_Deco_Flower3
+    asset: {fileID: 2800000, guid: 6ba11ec29a203314ea4176f15910f526, type: 3}
+  - path: Art/Game/Main Page/MapDeco/Map_Deco_Tree1
+    asset: {fileID: 2800000, guid: 4e23768d29478874e9370ef852d20c4f, type: 3}
+  - path: Art/Game/Main Page/MapDeco/Map_Deco_Tree2
+    asset: {fileID: 2800000, guid: d35d906ce41f5084fa4cf855bf4f71f3, type: 3}
+  - path: Art/Game/Main Page/MapDeco/Map_Deco_Tree3
+    asset: {fileID: 2800000, guid: ba1a3667d34afac468a38f7d28a11ea5, type: 3}
+  - path: Art/Game/Main Page/MapDeco/Map_Deco_Tree4
+    asset: {fileID: 2800000, guid: fbed9d32d08a15546b4a1f3a00593b37, type: 3}
+  - path: Art/Game/Main Page/MapDeco/Map_Deco_Tree5
+    asset: {fileID: 2800000, guid: 18ffe88ae3e552244a5aee3950753c2d, type: 3}
+  - path: Art/Game/Main Page/MapDeco/Map_Deco_Tree6
+    asset: {fileID: 2800000, guid: aa33033264496a449a1ce6c7d264c728, type: 3}
+  - path: Art/Game/Main Page/MapDeco/Map_Light_1F
+    asset: {fileID: 2800000, guid: fc430d2dacd571c4da579b007921a9a1, type: 3}
+  - path: Art/Game/Main Page/MapDeco/Map_Light_2F
+    asset: {fileID: 2800000, guid: e704a28668ffc7c4ca1375627e677ca0, type: 3}
+  - path: Art/Game/Main Page/Map_PlatformRoofFront
+    asset: {fileID: 2800000, guid: 6d1192a7e4e93c8448329dace14ec168, type: 3}
+  - path: Art/Game/Open Messge/KakaoTalk_20261127_183643830
+    asset: {fileID: 2800000, guid: be4fa1c3855828e4588035fc83d40f91, type: 3}
+  - path: "Art/Game/Open Messge/KakaoTalk_20261127_1836438301 - \uBCF5\uC0AC\uBCF8"
+    asset: {fileID: 2800000, guid: bf5b5bd8dac85d642a5014ded9a24aba, type: 3}
+  - path: Art/Game/Sound/Icon_SoundOff
+    asset: {fileID: 2800000, guid: 98965bcac0e9f6d498d2cb71ecc86ea4, type: 3}
+  - path: Art/Game/Sound/Icon_SoundOn
+    asset: {fileID: 2800000, guid: 69226add3d9b6f04fbadf01190c1a417, type: 3}
+  - path: Art/Game/UI Image/Font/TitleFont
+    asset: {fileID: 12800000, guid: 2e93ca682d51b77449a17cdb58ffbfaf, type: 3}
+  - path: ArtLayers/01_Start/btn_Notice
+    asset: {fileID: 2800000, guid: 928607e0df9a9874ca1d46ae63dfead8, type: 3}
+  - path: ArtLayers/01_Start/btn_Start
+    asset: {fileID: 2800000, guid: e1ae71aa5d79e08458d0f43b85bd9001, type: 3}
+  - path: ArtLayers/01_Start/layout
+    asset: {fileID: 4900000, guid: 07a7419110ba424469dc0563d265afda, type: 3}
+  - path: ArtLayers/02_Popup_ParentNotice/bg_Dim
+    asset: {fileID: 2800000, guid: ee15c6c1c413d794c899034622241003, type: 3}
+  - path: ArtLayers/02_Popup_ParentNotice/btn_OK
+    asset: {fileID: 2800000, guid: 7431a5af274f15d47b6c77a29d4e0b0f, type: 3}
+  - path: ArtLayers/02_Popup_ParentNotice/layout
+    asset: {fileID: 4900000, guid: 78141c41d83885b4795bec461b891e23, type: 3}
+  - path: ArtLayers/02_Popup_ParentNotice/popup_ParentNotice
+    asset: {fileID: 2800000, guid: 4de001dc08d8f164ab52957a21b70d55, type: 3}
+  - path: ArtLayers/03_CharacterSelect/Face_btn_Next
+    asset: {fileID: 2800000, guid: ae97ed8d8ebe0c94eb622cb0701468f3, type: 3}
+  - path: ArtLayers/03_CharacterSelect/Face_btn_Prev
+    asset: {fileID: 2800000, guid: 286acdc4af90fc245aa935ff95cd18f6, type: 3}
+  - path: ArtLayers/03_CharacterSelect/Face_card_bg
+    asset: {fileID: 2800000, guid: a40e49c7610fab246958b205c2f61026, type: 3}
+  - path: ArtLayers/03_CharacterSelect/Face_txt_Bright
+    asset: {fileID: 2800000, guid: 8f62afaad4d3f8e48ba444e247a75d5f, type: 3}
+  - path: ArtLayers/03_CharacterSelect/Face_txt_Careful
+    asset: {fileID: 2800000, guid: 23ae2ead47b637a4dbf785d7ee7f0c4a, type: 3}
+  - path: ArtLayers/03_CharacterSelect/Face_txt_Smart
+    asset: {fileID: 2800000, guid: cf988538a2d0d3044b6361a72cf01ce4, type: 3}
+  - path: ArtLayers/03_CharacterSelect/Region_card_bg
+    asset: {fileID: 2800000, guid: 96af0549c1f9d274582b0707ceb0ffcc, type: 3}
+  - path: ArtLayers/03_CharacterSelect/Region_icon_Dropdown
+    asset: {fileID: 2800000, guid: 6fcd867e76c0f554e9de90c7815ce92c, type: 3}
+  - path: ArtLayers/03_CharacterSelect/Region_txt_Capital
+    asset: {fileID: 2800000, guid: 28cc19b19f9d42a41a81eb3a5e2bc4be, type: 3}
+  - path: ArtLayers/03_CharacterSelect/Region_txt_Chungcheong
+    asset: {fileID: 2800000, guid: 8a28618d3c5420544b420bdcedb00fde, type: 3}
+  - path: ArtLayers/03_CharacterSelect/Region_txt_Gangwon
+    asset: {fileID: 2800000, guid: aec531187eecafc4b879de950115c219, type: 3}
+  - path: ArtLayers/03_CharacterSelect/Region_txt_Honam
+    asset: {fileID: 2800000, guid: 6ed5b005aa8cdda4aa66b454518d7491, type: 3}
+  - path: ArtLayers/03_CharacterSelect/Region_txt_Yeongnam
+    asset: {fileID: 2800000, guid: f5373e54f85680f46aa53b0d34e660fa, type: 3}
+  - path: ArtLayers/03_CharacterSelect/bg_CharacterSelect
+    asset: {fileID: 2800000, guid: 6ed7f5a08905e884cb2efbccf1b935b9, type: 3}
+  - path: ArtLayers/03_CharacterSelect/btn_Cancel
+    asset: {fileID: 2800000, guid: d15c827db2ad946459833e2c8215e28f, type: 3}
+  - path: ArtLayers/03_CharacterSelect/btn_Go
+    asset: {fileID: 2800000, guid: a3ee0400d3afc994db1d05ae1a229eae, type: 3}
+  - path: ArtLayers/03_CharacterSelect/img_Character_Placeholder
+    asset: {fileID: 2800000, guid: 00bdba3d963f83b4cb83d91b19c5f5e4, type: 3}
+  - path: ArtLayers/03_CharacterSelect/layout
+    asset: {fileID: 4900000, guid: 231779ebf1897674b9d9ed61fdab7314, type: 3}
+  - path: ArtLayers/03_CharacterSelect_Sparkle/Face_txt_Bright
+    asset: {fileID: 2800000, guid: 3d647936509b64849b00ec0876b7308c, type: 3}
+  - path: ArtLayers/03_CharacterSelect_Sparkle/Shadow
+    asset: {fileID: 2800000, guid: 8483b3b4961870045bdd395c0d9a646d, type: 3}
+  - path: ArtLayers/03_CharacterSelect_Sparkle/Sparkle_Arm_L
+    asset: {fileID: 2800000, guid: a74fba0e45598dd499767257f53f76b6, type: 3}
+  - path: ArtLayers/03_CharacterSelect_Sparkle/Sparkle_Arm_R
+    asset: {fileID: 2800000, guid: 9184726364e8b9a408680f2980992408, type: 3}
+  - path: ArtLayers/03_CharacterSelect_Sparkle/Sparkle_Body
+    asset: {fileID: 2800000, guid: 694facf140b701842ba766d8a9bec23f, type: 3}
+  - path: ArtLayers/03_CharacterSelect_Sparkle/Sparkle_Brow_L
+    asset: {fileID: 2800000, guid: 01fcd867e19d28f4095a3e5265eb997b, type: 3}
+  - path: ArtLayers/03_CharacterSelect_Sparkle/Sparkle_Brow_R
+    asset: {fileID: 2800000, guid: 14eed236661ed5b43b37db06786bb4eb, type: 3}
+  - path: ArtLayers/03_CharacterSelect_Sparkle/Sparkle_Cape
+    asset: {fileID: 2800000, guid: 56dafd29c6429854a97eb0c36187da05, type: 3}
+  - path: ArtLayers/03_CharacterSelect_Sparkle/Sparkle_Cheek_L
+    asset: {fileID: 2800000, guid: d45d5c131fa5f7d41a513c6221706f48, type: 3}
+  - path: ArtLayers/03_CharacterSelect_Sparkle/Sparkle_Cheek_R
+    asset: {fileID: 2800000, guid: 3ddf564cee28e5e41a7e57ed62ecd289, type: 3}
+  - path: ArtLayers/03_CharacterSelect_Sparkle/Sparkle_Collar
+    asset: {fileID: 2800000, guid: af3e4878e9c917649a32ec125ef3a0f4, type: 3}
+  - path: ArtLayers/03_CharacterSelect_Sparkle/Sparkle_Ear_L
+    asset: {fileID: 2800000, guid: 9ca85cdc885ef054587bd9a892ea073e, type: 3}
+  - path: ArtLayers/03_CharacterSelect_Sparkle/Sparkle_Ear_R
+    asset: {fileID: 2800000, guid: e01157fefb786e145be4fdff1066455f, type: 3}
+  - path: ArtLayers/03_CharacterSelect_Sparkle/Sparkle_Eye_L
+    asset: {fileID: 2800000, guid: e885d9083537788439afb11d32f6c419, type: 3}
+  - path: ArtLayers/03_CharacterSelect_Sparkle/Sparkle_Eye_R
+    asset: {fileID: 2800000, guid: 259e8fe0c22b8f24596ee6372e2cb13f, type: 3}
+  - path: ArtLayers/03_CharacterSelect_Sparkle/Sparkle_Face
+    asset: {fileID: 2800000, guid: 9d903900a6c8614489652d140434cc26, type: 3}
+  - path: ArtLayers/03_CharacterSelect_Sparkle/Sparkle_Hair_Back
+    asset: {fileID: 2800000, guid: 247f2e50130490446905bf6e45c46be8, type: 3}
+  - path: ArtLayers/03_CharacterSelect_Sparkle/Sparkle_Hair_Front
+    asset: {fileID: 2800000, guid: 657a64f4ae531a640a1c29b421864f0a, type: 3}
+  - path: ArtLayers/03_CharacterSelect_Sparkle/Sparkle_Hat_Base
+    asset: {fileID: 2800000, guid: 59e323abc23bb4b449a8be5e6cd892e7, type: 3}
+  - path: ArtLayers/03_CharacterSelect_Sparkle/Sparkle_Hat_Bow
+    asset: {fileID: 2800000, guid: 9e9b6aee395d3504c835ce0e326e8031, type: 3}
+  - path: ArtLayers/03_CharacterSelect_Sparkle/Sparkle_Leg_L
+    asset: {fileID: 2800000, guid: f6e46091b0d3e8e489d0804eebf26faa, type: 3}
+  - path: ArtLayers/03_CharacterSelect_Sparkle/Sparkle_Leg_R
+    asset: {fileID: 2800000, guid: 8c456076f1aa7af40a25d39d89e69360, type: 3}
+  - path: ArtLayers/03_CharacterSelect_Sparkle/Sparkle_Mouth
+    asset: {fileID: 2800000, guid: dc76236ffee23b742a6d0a518e2d9bc3, type: 3}
+  - path: ArtLayers/03_CharacterSelect_Sparkle/Sparkle_Nose
+    asset: {fileID: 2800000, guid: 27c962dab4b369a4f90736056fd78a32, type: 3}
+  - path: ArtLayers/03_CharacterSelect_Sparkle/layout
+    asset: {fileID: 4900000, guid: 96c00b9838843cd4787bc206eea6672d, type: 3}
+  - path: ArtLayers/04_Popup_RegionSelect/Capital_btn_Default
+    asset: {fileID: 2800000, guid: 33ec6bd77fbf73f4c8931a4c87aa73e7, type: 3}
+  - path: ArtLayers/04_Popup_RegionSelect/Capital_btn_Selected
+    asset: {fileID: 2800000, guid: a394a196cd392f640a39fb8145311b5c, type: 3}
+  - path: ArtLayers/04_Popup_RegionSelect/Chungcheong_btn_Default
+    asset: {fileID: 2800000, guid: ac6e3adaf8327e94a8d15043fd824e75, type: 3}
+  - path: ArtLayers/04_Popup_RegionSelect/Chungcheong_btn_Selected
+    asset: {fileID: 2800000, guid: 6702e24167919094a997eec673417b1a, type: 3}
+  - path: ArtLayers/04_Popup_RegionSelect/Gangwon_btn_Default
+    asset: {fileID: 2800000, guid: d6681ec8760178b4cbed709f5c7f40ac, type: 3}
+  - path: ArtLayers/04_Popup_RegionSelect/Gangwon_btn_Selected
+    asset: {fileID: 2800000, guid: c9506dfcdd5461547b3c9f55ab56ca54, type: 3}
+  - path: ArtLayers/04_Popup_RegionSelect/Honam_btn_Default
+    asset: {fileID: 2800000, guid: fb4d0b3696b041848af29c77c38087be, type: 3}
+  - path: ArtLayers/04_Popup_RegionSelect/Honam_btn_Selected
+    asset: {fileID: 2800000, guid: 3ce382402a190bb4294a97d452e8345f, type: 3}
+  - path: ArtLayers/04_Popup_RegionSelect/Yeongnam_btn_Default
+    asset: {fileID: 2800000, guid: 2f29f4aa2b3c98c4eb01adf4039b2756, type: 3}
+  - path: ArtLayers/04_Popup_RegionSelect/Yeongnam_btn_Selected
+    asset: {fileID: 2800000, guid: 435db160c942a5148a4a47cedf83901b, type: 3}
+  - path: ArtLayers/04_Popup_RegionSelect/bg_Dim
+    asset: {fileID: 2800000, guid: 05041ac31f9266d4c9b27d0cd571f1e3, type: 3}
+  - path: ArtLayers/04_Popup_RegionSelect/btn_Done
+    asset: {fileID: 2800000, guid: 86f507284d36b5a4a8059a9f33e85d55, type: 3}
+  - path: ArtLayers/04_Popup_RegionSelect/layout
+    asset: {fileID: 4900000, guid: 459c95a07140c8a4191380a5eae4c464, type: 3}
+  - path: ArtLayers/04_Popup_RegionSelect/popup_RegionSelect
+    asset: {fileID: 2800000, guid: 19be6cceb266fd94cbb1817b749235fa, type: 3}
+  - path: ArtLayers/05_Popup_QuitConfirm/bg_Dim
+    asset: {fileID: 2800000, guid: 5ebda34ed4f1e3a44be0c067de9236e5, type: 3}
+  - path: ArtLayers/05_Popup_QuitConfirm/btn_Continue
+    asset: {fileID: 2800000, guid: e06252d5fa407d6428c278a617f3bd36, type: 3}
+  - path: ArtLayers/05_Popup_QuitConfirm/btn_Quit
+    asset: {fileID: 2800000, guid: e03c3dcab3f071f40bf87840471b4b37, type: 3}
+  - path: ArtLayers/05_Popup_QuitConfirm/layout
+    asset: {fileID: 4900000, guid: 3a98fb6dbbd55554a923939916c5adf5, type: 3}
+  - path: ArtLayers/05_Popup_QuitConfirm/popup_QuitConfirm
+    asset: {fileID: 2800000, guid: 6e7e377c22c2f8641b3acfe65990ea1a, type: 3}
+  - path: ArtLayers/06_Story_Dialogue/Dialog_Detective_LetsGo
+    asset: {fileID: 2800000, guid: 7101687ac550b764c8617ba99782a4e4, type: 3}
+  - path: ArtLayers/06_Story_Dialogue/Dialog_Narration
+    asset: {fileID: 2800000, guid: 6b16c4138809bcf48a84395bcf79ae24, type: 3}
+  - path: ArtLayers/06_Story_Dialogue/Dialog_StationStaff_Emergency
+    asset: {fileID: 2800000, guid: df1b41a7659baa74894de21fbaf65a5b, type: 3}
+  - path: ArtLayers/06_Story_Dialogue/Dialog_StationStaff_WhatHappened
+    asset: {fileID: 2800000, guid: 55855c76bad74e44e92c1c6141a62367, type: 3}
+  - path: ArtLayers/06_Story_Dialogue/btn_Skip
+    asset: {fileID: 2800000, guid: be7d9e50685752348aa1748b5b5b8109, type: 3}
+  - path: ArtLayers/06_Story_Dialogue/layout
+    asset: {fileID: 4900000, guid: 1d1fd150598ed1a47a16961c97a786c0, type: 3}
+  - path: ArtLayers/07_Map_Popup_DetectiveGuide/btn_OK
+    asset: {fileID: 2800000, guid: fd7a2113543a5b74181211d3ede6463f, type: 3}
+  - path: ArtLayers/07_Map_Popup_DetectiveGuide/layout
+    asset: {fileID: 4900000, guid: f3069ed417076ff46abf16548d6df8e8, type: 3}
+  - path: ArtLayers/07_Map_Popup_DetectiveGuide/popup_DetectiveGuide
+    asset: {fileID: 2800000, guid: 0441c75401269eb49a5c70c1bc4dde21, type: 3}
+  - path: ArtLayers/08_Map/btn_Back
+    asset: {fileID: 2800000, guid: 545e8b81af096c7449a841dd2bf35a6a, type: 3}
+  - path: ArtLayers/08_Map/btn_HowToPlay
+    asset: {fileID: 2800000, guid: 1b2505876b15f65459503fea54bfb637, type: 3}
+  - path: ArtLayers/08_Map/layout
+    asset: {fileID: 4900000, guid: 0f1033be55b47c740be0e8a6dd591ca9, type: 3}
+  - path: ArtLayers/08_Map_Careful/Careful_Arm_L
+    asset: {fileID: 2800000, guid: 9143ad7c636bfb640a83b7838f1079a1, type: 3}
+  - path: ArtLayers/08_Map_Careful/Careful_Arm_R
+    asset: {fileID: 2800000, guid: 39a402c4e3471b34db881f67d9b91d1e, type: 3}
+  - path: ArtLayers/08_Map_Careful/Careful_Body
+    asset: {fileID: 2800000, guid: 3a57916a3fdd4b343bbb5451658465e6, type: 3}
+  - path: ArtLayers/08_Map_Careful/Careful_Brow_L
+    asset: {fileID: 2800000, guid: b5cef9e966c71744eb23ae9b3f8de4bd, type: 3}
+  - path: ArtLayers/08_Map_Careful/Careful_Brow_R
+    asset: {fileID: 2800000, guid: 50a70b26665d4e34f96e0fa3e46b1075, type: 3}
+  - path: ArtLayers/08_Map_Careful/Careful_Cheek_L
+    asset: {fileID: 2800000, guid: 13d00486e5f84c4458db63a2b4df0ae3, type: 3}
+  - path: ArtLayers/08_Map_Careful/Careful_Cheek_R
+    asset: {fileID: 2800000, guid: fbf7aedf786492749810b7d158860915, type: 3}
+  - path: ArtLayers/08_Map_Careful/Careful_Collar
+    asset: {fileID: 2800000, guid: 7335eacf4c7b9364fbb6defc49466b04, type: 3}
+  - path: ArtLayers/08_Map_Careful/Careful_Ear_L
+    asset: {fileID: 2800000, guid: f42e12e08aab9b446907b9b1c4236bb3, type: 3}
+  - path: ArtLayers/08_Map_Careful/Careful_Ear_R
+    asset: {fileID: 2800000, guid: 53093abcf4f03f6429c4eeed6e70b80e, type: 3}
+  - path: ArtLayers/08_Map_Careful/Careful_Eye_L
+    asset: {fileID: 2800000, guid: b1fea780a215a9540aa3f1afbcd84761, type: 3}
+  - path: ArtLayers/08_Map_Careful/Careful_Eye_R
+    asset: {fileID: 2800000, guid: bc030f6055447c244ac098f66ec8cfdf, type: 3}
+  - path: ArtLayers/08_Map_Careful/Careful_Face
+    asset: {fileID: 2800000, guid: 182587e86c89cb0489a8fdf77eb10501, type: 3}
+  - path: ArtLayers/08_Map_Careful/Careful_Hair_Back
+    asset: {fileID: 2800000, guid: 7bae26c06878028428bbfed427e3045c, type: 3}
+  - path: ArtLayers/08_Map_Careful/Careful_Hair_Front
+    asset: {fileID: 2800000, guid: ee4a95d012ee30b47b7bd999a7d690f2, type: 3}
+  - path: ArtLayers/08_Map_Careful/Careful_Hat_Base
+    asset: {fileID: 2800000, guid: 14f9991a25d15c947a75b8f4da17ff33, type: 3}
+  - path: ArtLayers/08_Map_Careful/Careful_Hat_Bow
+    asset: {fileID: 2800000, guid: 7a92ee8a0b1ff1d45937ee2f01700f92, type: 3}
+  - path: ArtLayers/08_Map_Careful/Careful_Leg_L
+    asset: {fileID: 2800000, guid: 59eb9028bd0f40940812e3ad77f3fb57, type: 3}
+  - path: ArtLayers/08_Map_Careful/Careful_Leg_R
+    asset: {fileID: 2800000, guid: 85ba9f3ab6b89b3469a28cba9999c963, type: 3}
+  - path: ArtLayers/08_Map_Careful/Careful_Mouth
+    asset: {fileID: 2800000, guid: 1f92b8d778895704db8e56c6ab3351b0, type: 3}
+  - path: ArtLayers/08_Map_Careful/Careful_Nose
+    asset: {fileID: 2800000, guid: 43d90146385bd7c4eacc966f2b8f9a87, type: 3}
+  - path: ArtLayers/08_Map_Careful/dialog_Hint
+    asset: {fileID: 2800000, guid: 52e07a6758a140f43a4e6207da82227e, type: 3}
+  - path: ArtLayers/08_Map_Careful/layout
+    asset: {fileID: 4900000, guid: ca0c2bc0d262f8c4085439cd67ea5030, type: 3}
+  - path: ArtLayers/08_Map_Smart/Siren1_img_Glow
+    asset: {fileID: 2800000, guid: e25ab14f062442441b308a198b17fad9, type: 3}
+  - path: ArtLayers/08_Map_Smart/Siren1_img_Light
+    asset: {fileID: 2800000, guid: 5d0b0849e46eb7c43b35832d3f4dd3a4, type: 3}
+  - path: ArtLayers/08_Map_Smart/Siren2_img_Glow
+    asset: {fileID: 2800000, guid: d10e19f1ac16d9c4ab433599328f4399, type: 3}
+  - path: ArtLayers/08_Map_Smart/Siren2_img_Light
+    asset: {fileID: 2800000, guid: 53f87f680e393454e996810f4dedc457, type: 3}
+  - path: ArtLayers/08_Map_Smart/Siren3_img_Glow
+    asset: {fileID: 2800000, guid: ce60faa536e9cf84b94b19dcfaceb268, type: 3}
+  - path: ArtLayers/08_Map_Smart/Siren3_img_Light
+    asset: {fileID: 2800000, guid: daec0baaf3168984ab2fb5b31f391cba, type: 3}
+  - path: ArtLayers/08_Map_Smart/Smart_Arm_L
+    asset: {fileID: 2800000, guid: 60f9a8f549a20a647b831a975a46a6f6, type: 3}
+  - path: ArtLayers/08_Map_Smart/Smart_Arm_R
+    asset: {fileID: 2800000, guid: 50be70e807036c54a8892291773272ee, type: 3}
+  - path: ArtLayers/08_Map_Smart/Smart_Body
+    asset: {fileID: 2800000, guid: 5ed3aa96da566af4bacbf669a5acb5e7, type: 3}
+  - path: ArtLayers/08_Map_Smart/Smart_Brow_L
+    asset: {fileID: 2800000, guid: c85422f33aa81d14b9a53e9717464919, type: 3}
+  - path: ArtLayers/08_Map_Smart/Smart_Brow_R
+    asset: {fileID: 2800000, guid: cf4af78cc92b8794e952fd3e6fd54272, type: 3}
+  - path: ArtLayers/08_Map_Smart/Smart_Cape
+    asset: {fileID: 2800000, guid: a23886889056f1a4ea90bf8e85faaa1b, type: 3}
+  - path: ArtLayers/08_Map_Smart/Smart_Cheek_L
+    asset: {fileID: 2800000, guid: 0b2312245cc297f44af107e4bec8c8b1, type: 3}
+  - path: ArtLayers/08_Map_Smart/Smart_Cheek_R
+    asset: {fileID: 2800000, guid: eab03d4dfadcfaa468cb9017800fb03f, type: 3}
+  - path: ArtLayers/08_Map_Smart/Smart_Collar
+    asset: {fileID: 2800000, guid: 993b00fcc7ad14545b7c4e1e5de991aa, type: 3}
+  - path: ArtLayers/08_Map_Smart/Smart_Ear_L
+    asset: {fileID: 2800000, guid: bb56f0b49f4b19948b95e3e0048ed939, type: 3}
+  - path: ArtLayers/08_Map_Smart/Smart_Ear_R
+    asset: {fileID: 2800000, guid: 03cacf6564b81eb4f809a4ff738bdcd6, type: 3}
+  - path: ArtLayers/08_Map_Smart/Smart_Eye_L
+    asset: {fileID: 2800000, guid: 2a589f5f7e16f0f47a95b320b92756e4, type: 3}
+  - path: ArtLayers/08_Map_Smart/Smart_Eye_R
+    asset: {fileID: 2800000, guid: cefe37af4b7bb444fb093fc61babfc70, type: 3}
+  - path: ArtLayers/08_Map_Smart/Smart_Face
+    asset: {fileID: 2800000, guid: 77154b83c2c15094ab316d44d4b32e24, type: 3}
+  - path: ArtLayers/08_Map_Smart/Smart_Hair
+    asset: {fileID: 2800000, guid: 60dbf468b168b2242b8a80cbbb34d286, type: 3}
+  - path: ArtLayers/08_Map_Smart/Smart_Hat_Base
+    asset: {fileID: 2800000, guid: 1b908d699c709454c81b6ead7a301065, type: 3}
+  - path: ArtLayers/08_Map_Smart/Smart_Hat_Bow
+    asset: {fileID: 2800000, guid: 48e88cf887f8f4442a80ae410829716f, type: 3}
+  - path: ArtLayers/08_Map_Smart/Smart_Leg_L
+    asset: {fileID: 2800000, guid: d7730d50b97e9804b8ef0f7a91971137, type: 3}
+  - path: ArtLayers/08_Map_Smart/Smart_Leg_R
+    asset: {fileID: 2800000, guid: 0b851451584c7884082dcdc0db1ffe9e, type: 3}
+  - path: ArtLayers/08_Map_Smart/Smart_Mouth
+    asset: {fileID: 2800000, guid: 56c3cc2d2c276eb4b9b94e78b9c1f03f, type: 3}
+  - path: ArtLayers/08_Map_Smart/Smart_Nose
+    asset: {fileID: 2800000, guid: ca04bd6e33146b149a0304caad5a7ecb, type: 3}
+  - path: ArtLayers/08_Map_Smart/bg_Map
+    asset: {fileID: 2800000, guid: 9688e25ff8666dc488e6755b86ed9b32, type: 3}
+  - path: ArtLayers/08_Map_Smart/btn_Back
+    asset: {fileID: 2800000, guid: 719e86b2d63c4774a86c461a703bcce9, type: 3}
+  - path: ArtLayers/08_Map_Smart/btn_HowToPlay
+    asset: {fileID: 2800000, guid: 9f80d71247a713445a182c3aa613089b, type: 3}
+  - path: ArtLayers/08_Map_Smart/dialog_Hint
+    asset: {fileID: 2800000, guid: 938890cbb7bd2c749a5bd272776b5d0c, type: 3}
+  - path: ArtLayers/08_Map_Smart/img_Map
+    asset: {fileID: 2800000, guid: d882af24bcaf6904ca9b1818fdd9c19e, type: 3}
+  - path: ArtLayers/08_Map_Smart/layout
+    asset: {fileID: 4900000, guid: f401d3e973a4d3846afb63b8934fe62e, type: 3}
+  - path: ArtLayers/08_Map_Sparkle/Sparkle_Arm_L
+    asset: {fileID: 2800000, guid: 99505eaad04aed540911db7c30e6dcf7, type: 3}
+  - path: ArtLayers/08_Map_Sparkle/Sparkle_Arm_R
+    asset: {fileID: 2800000, guid: 84e6c6f6d19fbc04c902405821a793ea, type: 3}
+  - path: ArtLayers/08_Map_Sparkle/Sparkle_Body
+    asset: {fileID: 2800000, guid: 717dca1bedcfbe0419fd27ab4fb23f0a, type: 3}
+  - path: ArtLayers/08_Map_Sparkle/Sparkle_Brow_L
+    asset: {fileID: 2800000, guid: f16bbf7a3efb2c646b54b8fabe6e0fdf, type: 3}
+  - path: ArtLayers/08_Map_Sparkle/Sparkle_Brow_R
+    asset: {fileID: 2800000, guid: b73842447d83ace43a0b1236c17be7df, type: 3}
+  - path: ArtLayers/08_Map_Sparkle/Sparkle_Cape
+    asset: {fileID: 2800000, guid: 32ecc9edf58ba3b408ef0736f3bc785e, type: 3}
+  - path: ArtLayers/08_Map_Sparkle/Sparkle_Cheek_L
+    asset: {fileID: 2800000, guid: 74c16a4293f97c64d9007c53feb60d59, type: 3}
+  - path: ArtLayers/08_Map_Sparkle/Sparkle_Cheek_R
+    asset: {fileID: 2800000, guid: d2ea6ebf94488fe478076e54138bdc46, type: 3}
+  - path: ArtLayers/08_Map_Sparkle/Sparkle_Collar
+    asset: {fileID: 2800000, guid: efcf719a2e16d9347b51f40a03573220, type: 3}
+  - path: ArtLayers/08_Map_Sparkle/Sparkle_Ear_L
+    asset: {fileID: 2800000, guid: 79931365fcba6a648b339b2e496eccda, type: 3}
+  - path: ArtLayers/08_Map_Sparkle/Sparkle_Ear_R
+    asset: {fileID: 2800000, guid: a0704298647a1084ca3d6aea3dcf7eed, type: 3}
+  - path: ArtLayers/08_Map_Sparkle/Sparkle_Eye_L
+    asset: {fileID: 2800000, guid: 91fb1a3bc945aa7479ec88b266317599, type: 3}
+  - path: ArtLayers/08_Map_Sparkle/Sparkle_Eye_R
+    asset: {fileID: 2800000, guid: 303e30c7087620e4e938d811a3e5a98d, type: 3}
+  - path: ArtLayers/08_Map_Sparkle/Sparkle_Face
+    asset: {fileID: 2800000, guid: 8bd7963b513486f4b8a3dd0f15eaaa52, type: 3}
+  - path: ArtLayers/08_Map_Sparkle/Sparkle_Hair_Back
+    asset: {fileID: 2800000, guid: ebf9ac9c49dd6e748b685492bdbc5ade, type: 3}
+  - path: ArtLayers/08_Map_Sparkle/Sparkle_Hair_Front
+    asset: {fileID: 2800000, guid: 0d38f41cd89959a4dacfccea80f1ff6a, type: 3}
+  - path: ArtLayers/08_Map_Sparkle/Sparkle_Hat_Base
+    asset: {fileID: 2800000, guid: 57e528788eecdae47a66b05ef68d97c2, type: 3}
+  - path: ArtLayers/08_Map_Sparkle/Sparkle_Hat_Bow
+    asset: {fileID: 2800000, guid: e93ab3b07a5f63b498d27d38b89a2295, type: 3}
+  - path: ArtLayers/08_Map_Sparkle/Sparkle_Leg_L
+    asset: {fileID: 2800000, guid: 102b5b060efe40a43b23d57c779dea50, type: 3}
+  - path: ArtLayers/08_Map_Sparkle/Sparkle_Leg_R
+    asset: {fileID: 2800000, guid: 3227da96ae2fe2049b5d3b5bc6c5e0b0, type: 3}
+  - path: ArtLayers/08_Map_Sparkle/Sparkle_Mouth
+    asset: {fileID: 2800000, guid: 809b16b4f73c30d4791a524b423866cd, type: 3}
+  - path: ArtLayers/08_Map_Sparkle/Sparkle_Nose
+    asset: {fileID: 2800000, guid: 6400e1da25677894099b03aeeee78c2b, type: 3}
+  - path: ArtLayers/08_Map_Sparkle/dialog_Hint
+    asset: {fileID: 2800000, guid: f581203bd18a30a4d9c841a4dfe126df, type: 3}
+  - path: ArtLayers/08_Map_Sparkle/layout
+    asset: {fileID: 4900000, guid: c5ea171bc6d95b04b8f022689d721c95, type: 3}
+  - path: ArtLayers/09_Popup_StageSelect/btn_Back
+    asset: {fileID: 2800000, guid: 0037c417eeba4184294614147de899d8, type: 3}
+  - path: ArtLayers/09_Popup_StageSelect/layout
+    asset: {fileID: 4900000, guid: 6faac5cb8da510145b8b6949fc1cc09a, type: 3}
+  - path: ArtLayers/10_Game1_FindDanger/btn_Back
+    asset: {fileID: 2800000, guid: f1a819e2d53b42c45bba7be62fb1678b, type: 3}
+  - path: ArtLayers/10_Game1_FindDanger/btn_Hint
+    asset: {fileID: 2800000, guid: e37cd50eb9a402241a13ca2924724480, type: 3}
+  - path: ArtLayers/10_Game1_FindDanger/layout
+    asset: {fileID: 4900000, guid: ad945112c3be60149aea352df8b77101, type: 3}
+  - path: ArtLayers/10_Game1_FindDanger/star3_0
+    asset: {fileID: 2800000, guid: 5dfde288d2e66b249bff9d2dc314833b, type: 3}
+  - path: ArtLayers/10_Game1_FindDanger/star3_1
+    asset: {fileID: 2800000, guid: 0839eca387d79114396e2c89ee520579, type: 3}
+  - path: ArtLayers/10_Game1_FindDanger/star3_2
+    asset: {fileID: 2800000, guid: ba546e7fcb1b9884a80acf362914e476, type: 3}
+  - path: ArtLayers/10_Game1_FindDanger/star3_3
+    asset: {fileID: 2800000, guid: 254bd007867cb724fa809b284b23cb57, type: 3}
+  - path: ArtLayers/10_Game1_FindDanger/title_Game1_FindDanger
+    asset: {fileID: 2800000, guid: 6b62e1c4419ed134b8d4b0143410a5c6, type: 3}
+  - path: ArtLayers/11_Game2_HelpPassengers/btn_Back
+    asset: {fileID: 2800000, guid: 714dba5abd2023647bb87c25feb88024, type: 3}
+  - path: ArtLayers/11_Game2_HelpPassengers/btn_Hint
+    asset: {fileID: 2800000, guid: 0a41b099759a34746b20bb65815ed8bf, type: 3}
+  - path: ArtLayers/11_Game2_HelpPassengers/layout
+    asset: {fileID: 4900000, guid: 17dbdefac6147b54b9767352be6d7e20, type: 3}
+  - path: ArtLayers/11_Game2_HelpPassengers/star5_1
+    asset: {fileID: 2800000, guid: 5af02c5171657664cabeba8c21d70eca, type: 3}
+  - path: ArtLayers/11_Game2_HelpPassengers/star5_2
+    asset: {fileID: 2800000, guid: d27d2aceb85774344b13fac286ff8b2e, type: 3}
+  - path: ArtLayers/11_Game2_HelpPassengers/star5_3
+    asset: {fileID: 2800000, guid: 59f67202162fac342b4046d29a5c0e0f, type: 3}
+  - path: ArtLayers/11_Game2_HelpPassengers/star5_4
+    asset: {fileID: 2800000, guid: 08abfe4f8ccbbb44e8e7601298e737da, type: 3}
+  - path: ArtLayers/11_Game2_HelpPassengers/star5_5
+    asset: {fileID: 2800000, guid: 747c74e3cf79162439646726b6cd7e2f, type: 3}
+  - path: ArtLayers/11_Game2_HelpPassengers/title_Game2_HelpPassengers
+    asset: {fileID: 2800000, guid: 7b077de0e79c87b4dbb12c4d7945d397, type: 3}
+  - path: ArtLayers/12_Popup_Hints_Game1/Common_btn_OK
+    asset: {fileID: 2800000, guid: 1b77595b8904a0f469f9df9b19a4806d, type: 3}
+  - path: ArtLayers/12_Popup_Hints_Game1/Hint1_popup_PassingThroughCrowd
+    asset: {fileID: 2800000, guid: 982ca4d7c9c26d846b776d615a7b0f93, type: 3}
+  - path: ArtLayers/12_Popup_Hints_Game1/Hint2_popup_WaitingForTrain
+    asset: {fileID: 2800000, guid: d840f08a63b561447b49b12be1cd89ca, type: 3}
+  - path: ArtLayers/12_Popup_Hints_Game1/Hint3_popup_Escalator
+    asset: {fileID: 2800000, guid: 6a0631f863c93f54185ae40a419e0c5b, type: 3}
+  - path: ArtLayers/12_Popup_Hints_Game1/layout
+    asset: {fileID: 4900000, guid: c0b5628a413593d46948359b48106382, type: 3}
+  - path: ArtLayers/12_Popup_Hints_Game2/Common_btn_OK
+    asset: {fileID: 2800000, guid: 4ca0a5523f0638748bc601ec0a722d6f, type: 3}
+  - path: ArtLayers/12_Popup_Hints_Game2/Hint1_popup_Alighting
+    asset: {fileID: 2800000, guid: 5abbbfa1982e9e44e89e3e6a983ac475, type: 3}
+  - path: ArtLayers/12_Popup_Hints_Game2/Hint2_popup_PlatformGap
+    asset: {fileID: 2800000, guid: 27bfe40c37b87a94eb60a74375ab0b54, type: 3}
+  - path: ArtLayers/12_Popup_Hints_Game2/Hint3_popup_HeavyLuggage
+    asset: {fileID: 2800000, guid: b53b7bd5705a11d40bef2688a95b4a8c, type: 3}
+  - path: ArtLayers/12_Popup_Hints_Game2/layout
+    asset: {fileID: 4900000, guid: 97eb3793cb037554b8130f8f001c6191, type: 3}
+  - path: ArtLayers/13_Popup_Results_Game1 1/Solved_btn_Done
+    asset: {fileID: 2800000, guid: 358f3e217ef6b3649948d6bbfd77b323, type: 3}
+  - path: ArtLayers/13_Popup_Results_Game1 1/Solved_popup
+    asset: {fileID: 2800000, guid: 32f785763bb93604ea6b87bb5040f66f, type: 3}
+  - path: ArtLayers/13_Popup_Results_Game1 1/layout
+    asset: {fileID: 4900000, guid: d859a573ddd42c34aabb081c15c9ae78, type: 3}
+  - path: ArtLayers/13_Popup_Results_Game1/Solved_btn_Done
+    asset: {fileID: 2800000, guid: 6501e3bda04cf8b41b411fbbdfb7e489, type: 3}
+  - path: ArtLayers/13_Popup_Results_Game1/Solved_popup
+    asset: {fileID: 2800000, guid: a8913bdb992290a4c8d67eb8c60196c6, type: 3}
+  - path: ArtLayers/13_Popup_Results_Game1/layout
+    asset: {fileID: 4900000, guid: adacb1f9cd9a67848b1d1561d387c4b2, type: 3}
+  - path: ArtLayers/13_Popup_Results_Game2/Solved_btn_Done
+    asset: {fileID: 2800000, guid: 8e0f9c24054a8ad41b07a7d3ef6de589, type: 3}
+  - path: ArtLayers/13_Popup_Results_Game2/Solved_popup
+    asset: {fileID: 2800000, guid: 72af1ffa8fe35b7499b66df24a24b1fe, type: 3}
+  - path: ArtLayers/13_Popup_Results_Game2/TryAgain_btn_Quit
+    asset: {fileID: 2800000, guid: 68be4030efebf4844b0143d697b4046a, type: 3}
+  - path: ArtLayers/13_Popup_Results_Game2/TryAgain_btn_Retry
+    asset: {fileID: 2800000, guid: ac2b8c7c6a428b245974a9de6cad8bf5, type: 3}
+  - path: ArtLayers/13_Popup_Results_Game2/TryAgain_popup
+    asset: {fileID: 2800000, guid: 233f40891bd18414290ed1c945220953, type: 3}
+  - path: ArtLayers/13_Popup_Results_Game2/layout
+    asset: {fileID: 4900000, guid: 0b780503bb9fc0f439dc3a7b1b765c6f, type: 3}
+  - path: ArtLayers/Game1_FindDanger/bg_Game1
+    asset: {fileID: 2800000, guid: c3443226a27ba8d4c8dbc329f0d00017, type: 3}
+  - path: ArtLayers/Game1_FindDanger/bg_Map
+    asset: {fileID: 2800000, guid: a8b79de23b62ce94499b4bd6684f7ab0, type: 3}
+  - path: ArtLayers/Game1_FindDanger/btn_Back
+    asset: {fileID: 2800000, guid: e66f97bec38f95a4ebc363521cc1b22d, type: 3}
+  - path: ArtLayers/Game1_FindDanger/btn_Hint
+    asset: {fileID: 2800000, guid: 0d588ed3592ce3e4d85d263d6c66c065, type: 3}
+  - path: ArtLayers/Game1_FindDanger/layout
+    asset: {fileID: 4900000, guid: 980f6a056f3d4f840b2f01ddfc3a2df2, type: 3}
+  - path: ArtLayers/Game1_FindDanger/star3_0
+    asset: {fileID: 2800000, guid: 736f0f117f097b94691443d8b59611eb, type: 3}
+  - path: ArtLayers/Game1_FindDanger/star3_1
+    asset: {fileID: 2800000, guid: 62e2a85358d3dc346a8ea2671352c373, type: 3}
+  - path: ArtLayers/Game1_FindDanger/star3_2
+    asset: {fileID: 2800000, guid: caf0f80b915df0442815d765b95b277c, type: 3}
+  - path: ArtLayers/Game1_FindDanger/star3_3
+    asset: {fileID: 2800000, guid: eef619206aebe0e4b9d4c6d82046dfa1, type: 3}
+  - path: ArtLayers/Game1_FindDanger/title_Game1_FindDanger
+    asset: {fileID: 2800000, guid: 3ba9e0f162b4e454d9914c2dc7fb109a, type: 3}
+  - path: ArtLayers/Map/Face_btn_Next
+    asset: {fileID: 2800000, guid: 2c2023b0d738617418679b52397b8123, type: 3}
+  - path: ArtLayers/Map/Face_btn_Prev
+    asset: {fileID: 2800000, guid: 6522202c2bbe62149b63ae0ddba716a9, type: 3}
+  - path: ArtLayers/Map/Face_card_bg
+    asset: {fileID: 2800000, guid: 424d7ffa5325bf148811048b0b9f9095, type: 3}
+  - path: ArtLayers/Map/Face_txt_Bright
+    asset: {fileID: 2800000, guid: 2145085e7a5e2f44994875efdf946019, type: 3}
+  - path: ArtLayers/Map/Face_txt_Careful
+    asset: {fileID: 2800000, guid: 5081dc710bb18814d9036278d9eb3c43, type: 3}
+  - path: ArtLayers/Map/Face_txt_Smart
+    asset: {fileID: 2800000, guid: 2a30b36eb0ddf8d48b8cf3d38614a814, type: 3}
+  - path: ArtLayers/Map/Region_card_bg
+    asset: {fileID: 2800000, guid: 3715788e77b9be74cb0c2fdf63fefcba, type: 3}
+  - path: ArtLayers/Map/Region_icon_Dropdown
+    asset: {fileID: 2800000, guid: 3b823feeae1671041a24154ee308dc43, type: 3}
+  - path: ArtLayers/Map/Region_txt_Capital
+    asset: {fileID: 2800000, guid: 879f72c82a718c1479cc61981e7c1ff7, type: 3}
+  - path: ArtLayers/Map/Region_txt_Chungcheong
+    asset: {fileID: 2800000, guid: 8c687ec25aa786447b4b28ff6574a86b, type: 3}
+  - path: ArtLayers/Map/Region_txt_Gangwon
+    asset: {fileID: 2800000, guid: 26be02dd750934a418bdacb84e2f6806, type: 3}
+  - path: ArtLayers/Map/Region_txt_Honam
+    asset: {fileID: 2800000, guid: d8a0fce29cc33314d9d120977bab7737, type: 3}
+  - path: ArtLayers/Map/Region_txt_Yeongnam
+    asset: {fileID: 2800000, guid: c3fff852758bc0e459b3dfbb657cf3fe, type: 3}
+  - path: ArtLayers/Map/bg_CharacterSelect
+    asset: {fileID: 2800000, guid: 8217569254be0b84b9945de7cc0c5f76, type: 3}
+  - path: ArtLayers/Map/btn_Cancel
+    asset: {fileID: 2800000, guid: f193457a508c50a458e34a337f668dac, type: 3}
+  - path: ArtLayers/Map/btn_Go
+    asset: {fileID: 2800000, guid: a2ca1d09dccb8784b9af9df784708a1c, type: 3}
+  - path: ArtLayers/Map/img_Character_Placeholder
+    asset: {fileID: 2800000, guid: 1158cc4348ce0ad46aebadc22feea541, type: 3}
+  - path: ArtLayers/Map/layout
+    asset: {fileID: 4900000, guid: ad4b32f1ecb8ffd4cb39b11778b0e280, type: 3}
+  - path: ArtLayers/Map_Careful/Careful_Arm_L
+    asset: {fileID: 2800000, guid: eacec5936741df74087394f825cfd2ba, type: 3}
+  - path: ArtLayers/Map_Careful/Careful_Arm_R
+    asset: {fileID: 2800000, guid: 93c492b6bc7da334e8333a836dd0991d, type: 3}
+  - path: ArtLayers/Map_Careful/Careful_Body
+    asset: {fileID: 2800000, guid: 8f2f64a41602d034dad296a74c6aa501, type: 3}
+  - path: ArtLayers/Map_Careful/Careful_Brow_L
+    asset: {fileID: 2800000, guid: d2057d6a4c91b554c8073308838b3e5c, type: 3}
+  - path: ArtLayers/Map_Careful/Careful_Brow_R
+    asset: {fileID: 2800000, guid: 20e8ee6ad41fe9e4eaec2b087a1a25ac, type: 3}
+  - path: ArtLayers/Map_Careful/Careful_Cheek_L
+    asset: {fileID: 2800000, guid: 60f78970b2c121945af1ae5caad758a5, type: 3}
+  - path: ArtLayers/Map_Careful/Careful_Cheek_R
+    asset: {fileID: 2800000, guid: a300b671dc68a884c9ab93af3aa85af6, type: 3}
+  - path: ArtLayers/Map_Careful/Careful_Collar
+    asset: {fileID: 2800000, guid: a84d275550b07924481ef63e706de980, type: 3}
+  - path: ArtLayers/Map_Careful/Careful_Ear_L
+    asset: {fileID: 2800000, guid: d313f7bbab5ebb84ebb70513192750c5, type: 3}
+  - path: ArtLayers/Map_Careful/Careful_Ear_R
+    asset: {fileID: 2800000, guid: 3e185c4bb56ffa847bc57d18e870b3ec, type: 3}
+  - path: ArtLayers/Map_Careful/Careful_Eye_L
+    asset: {fileID: 2800000, guid: ab1b858b9f349d44cb03cc84771c0692, type: 3}
+  - path: ArtLayers/Map_Careful/Careful_Eye_R
+    asset: {fileID: 2800000, guid: 1b295eb366b567744bf7e74bd240398c, type: 3}
+  - path: ArtLayers/Map_Careful/Careful_Face
+    asset: {fileID: 2800000, guid: b6f1e8539c355d447a21d906b98bcdf4, type: 3}
+  - path: ArtLayers/Map_Careful/Careful_Hair_Back
+    asset: {fileID: 2800000, guid: ef669d8b6993f6349bf1202f986fae6a, type: 3}
+  - path: ArtLayers/Map_Careful/Careful_Hair_Front
+    asset: {fileID: 2800000, guid: 834f19500604da242aae966624fcdf12, type: 3}
+  - path: ArtLayers/Map_Careful/Careful_Hat_Base
+    asset: {fileID: 2800000, guid: 2d08104098db2d3449433bd4ca5f5536, type: 3}
+  - path: ArtLayers/Map_Careful/Careful_Hat_Bow
+    asset: {fileID: 2800000, guid: d1e63f8f65be13049995cb3ceb40f22b, type: 3}
+  - path: ArtLayers/Map_Careful/Careful_Leg_L
+    asset: {fileID: 2800000, guid: 1c038fac79da46b4cb437471317e5885, type: 3}
+  - path: ArtLayers/Map_Careful/Careful_Leg_R
+    asset: {fileID: 2800000, guid: 45524f3e4e20e6c4abc48dfddddcd481, type: 3}
+  - path: ArtLayers/Map_Careful/Careful_Mouth
+    asset: {fileID: 2800000, guid: f209d588b55b37241817aa2fd8b09dc4, type: 3}
+  - path: ArtLayers/Map_Careful/Careful_Nose
+    asset: {fileID: 2800000, guid: 1b8d601feaceef647a27ca1ec93c98f4, type: 3}
+  - path: ArtLayers/Map_Careful/dialog_Hint
+    asset: {fileID: 2800000, guid: 07fb2f80a67dc4346a9591e78eb9b344, type: 3}
+  - path: ArtLayers/Map_Careful/layout
+    asset: {fileID: 4900000, guid: 1281b00c9cd019f478930493b072f8a0, type: 3}
+  - path: ArtLayers/Map_Smart/Siren1_img_Glow
+    asset: {fileID: 2800000, guid: f46dbaf3b8ef95043ad78cde5d5dd7c4, type: 3}
+  - path: ArtLayers/Map_Smart/Siren1_img_Light
+    asset: {fileID: 2800000, guid: 3b6dd40a74b35f148bc31e639db1d5dc, type: 3}
+  - path: ArtLayers/Map_Smart/Siren2_img_Glow
+    asset: {fileID: 2800000, guid: 488ee6203e0cac74bae7864e0ee8a29d, type: 3}
+  - path: ArtLayers/Map_Smart/Siren2_img_Light
+    asset: {fileID: 2800000, guid: 1e345d5ec92035c43a705fdb28e355e8, type: 3}
+  - path: ArtLayers/Map_Smart/Siren3_img_Glow
+    asset: {fileID: 2800000, guid: cc6c62cf3aa83aa469bdae1e5346c937, type: 3}
+  - path: ArtLayers/Map_Smart/Siren3_img_Light
+    asset: {fileID: 2800000, guid: b65323741734d6046af3ef0404fb3f16, type: 3}
+  - path: ArtLayers/Map_Smart/Smart_Arm_L
+    asset: {fileID: 2800000, guid: d44a808477141264f82a5cf97516f758, type: 3}
+  - path: ArtLayers/Map_Smart/Smart_Arm_R
+    asset: {fileID: 2800000, guid: 59e31f40418617942b57fba666de6fbd, type: 3}
+  - path: ArtLayers/Map_Smart/Smart_Body
+    asset: {fileID: 2800000, guid: 787c9fa5bc2c9a1408f01edff5b2e36f, type: 3}
+  - path: ArtLayers/Map_Smart/Smart_Brow_L
+    asset: {fileID: 2800000, guid: 54e051182d8ffdf41836c589c68291e7, type: 3}
+  - path: ArtLayers/Map_Smart/Smart_Brow_R
+    asset: {fileID: 2800000, guid: dfba92a39f115464fb9ee666ec0d9168, type: 3}
+  - path: ArtLayers/Map_Smart/Smart_Cape
+    asset: {fileID: 2800000, guid: a443aba2bac2f9545aa633cc4e21ea2b, type: 3}
+  - path: ArtLayers/Map_Smart/Smart_Cheek_L
+    asset: {fileID: 2800000, guid: 2fb6448ae22edea40ad2746d884d37cc, type: 3}
+  - path: ArtLayers/Map_Smart/Smart_Cheek_R
+    asset: {fileID: 2800000, guid: 2e4ae593c71904844a12962ca4b05715, type: 3}
+  - path: ArtLayers/Map_Smart/Smart_Collar
+    asset: {fileID: 2800000, guid: b195b26883b10db4988d8d85d13e5062, type: 3}
+  - path: ArtLayers/Map_Smart/Smart_Ear_L
+    asset: {fileID: 2800000, guid: c2e487b13c6178e40a5443ec2599d56e, type: 3}
+  - path: ArtLayers/Map_Smart/Smart_Ear_R
+    asset: {fileID: 2800000, guid: 33fe6c6ec8a189944ab09a8136d5eb45, type: 3}
+  - path: ArtLayers/Map_Smart/Smart_Eye_L
+    asset: {fileID: 2800000, guid: 5d9701ee08b7a20459a5aeb337f3593e, type: 3}
+  - path: ArtLayers/Map_Smart/Smart_Eye_R
+    asset: {fileID: 2800000, guid: 5b96e5ebd3bf513469e925358ed6ecf0, type: 3}
+  - path: ArtLayers/Map_Smart/Smart_Face
+    asset: {fileID: 2800000, guid: 28d354601ae46714697ceca0aa2ed246, type: 3}
+  - path: ArtLayers/Map_Smart/Smart_Hair
+    asset: {fileID: 2800000, guid: fbcfe33a35cbb7549b8d567ff417fadf, type: 3}
+  - path: ArtLayers/Map_Smart/Smart_Hat_Base
+    asset: {fileID: 2800000, guid: 7b5d9bb3ef2271c4da834bab6cecbce9, type: 3}
+  - path: ArtLayers/Map_Smart/Smart_Hat_Bow
+    asset: {fileID: 2800000, guid: a312d75482923334c95fcccb1906eebc, type: 3}
+  - path: ArtLayers/Map_Smart/Smart_Leg_L
+    asset: {fileID: 2800000, guid: c37e82d9e6d4bf249862684cda551caa, type: 3}
+  - path: ArtLayers/Map_Smart/Smart_Leg_R
+    asset: {fileID: 2800000, guid: 540d7b2159f37a94f8042c481c3805c6, type: 3}
+  - path: ArtLayers/Map_Smart/Smart_Mouth
+    asset: {fileID: 2800000, guid: 43a507a870a852f49a30d5108f144364, type: 3}
+  - path: ArtLayers/Map_Smart/Smart_Nose
+    asset: {fileID: 2800000, guid: 5b1a47eaa62a68e4890b2669bd970751, type: 3}
+  - path: ArtLayers/Map_Smart/bg_Map
+    asset: {fileID: 2800000, guid: 8ae32982797b6d742acc08c4afd101f8, type: 3}
+  - path: ArtLayers/Map_Smart/btn_Back
+    asset: {fileID: 2800000, guid: c613a1d80d1a78f4c99d060074e15b1f, type: 3}
+  - path: ArtLayers/Map_Smart/btn_HowToPlay
+    asset: {fileID: 2800000, guid: 70d9d08000a3f5e469ec9e2cb189f6cb, type: 3}
+  - path: ArtLayers/Map_Smart/dialog_Hint
+    asset: {fileID: 2800000, guid: 91d59cfa10b4c684baa00dc3b39c6678, type: 3}
+  - path: ArtLayers/Map_Smart/img_Map
+    asset: {fileID: 2800000, guid: 2fed48ba520fbe94aa204098552bcd0e, type: 3}
+  - path: ArtLayers/Map_Smart/layout
+    asset: {fileID: 4900000, guid: cdb8b51b1ace246478e413f76720f675, type: 3}
+  - path: ArtLayers/Map_Sparkle/Sparkle_Arm_L
+    asset: {fileID: 2800000, guid: 3b7944d70697f0843a8d266d2546eefd, type: 3}
+  - path: ArtLayers/Map_Sparkle/Sparkle_Arm_R
+    asset: {fileID: 2800000, guid: 9c674675fa2b00148aa767b50de3210e, type: 3}
+  - path: ArtLayers/Map_Sparkle/Sparkle_Body
+    asset: {fileID: 2800000, guid: d71e8d20e6867784ab94440b13297b1f, type: 3}
+  - path: ArtLayers/Map_Sparkle/Sparkle_Brow_L
+    asset: {fileID: 2800000, guid: 65199f52aa02a4849a3ab5b9ff4cfd29, type: 3}
+  - path: ArtLayers/Map_Sparkle/Sparkle_Brow_R
+    asset: {fileID: 2800000, guid: d4f848aa1decfd64b8206cf345d52e13, type: 3}
+  - path: ArtLayers/Map_Sparkle/Sparkle_Cape
+    asset: {fileID: 2800000, guid: 148c5376a14978643976b1a5f4da5757, type: 3}
+  - path: ArtLayers/Map_Sparkle/Sparkle_Cheek_L
+    asset: {fileID: 2800000, guid: 37dcfd282678fab42a324f8db351c47b, type: 3}
+  - path: ArtLayers/Map_Sparkle/Sparkle_Cheek_R
+    asset: {fileID: 2800000, guid: d42e66c3b106b1e4fb377fbf69c102c5, type: 3}
+  - path: ArtLayers/Map_Sparkle/Sparkle_Collar
+    asset: {fileID: 2800000, guid: 4e19bc40874ed2946bba7b672c94d70d, type: 3}
+  - path: ArtLayers/Map_Sparkle/Sparkle_Ear_L
+    asset: {fileID: 2800000, guid: a704364feeaa38e488997a03ac7976a4, type: 3}
+  - path: ArtLayers/Map_Sparkle/Sparkle_Ear_R
+    asset: {fileID: 2800000, guid: 5cbcad96dcbe8f348b949d52788f1f9d, type: 3}
+  - path: ArtLayers/Map_Sparkle/Sparkle_Eye_L
+    asset: {fileID: 2800000, guid: 2ce6edc5775931d418072e6a8f24ff10, type: 3}
+  - path: ArtLayers/Map_Sparkle/Sparkle_Eye_R
+    asset: {fileID: 2800000, guid: ad69166ab52047d4dabda08454925d85, type: 3}
+  - path: ArtLayers/Map_Sparkle/Sparkle_Face
+    asset: {fileID: 2800000, guid: fe016a76880d82c4686dcc936e9094c4, type: 3}
+  - path: ArtLayers/Map_Sparkle/Sparkle_Hair_Back
+    asset: {fileID: 2800000, guid: dd8aefa81f150a441a7a72b3a832765f, type: 3}
+  - path: ArtLayers/Map_Sparkle/Sparkle_Hair_Front
+    asset: {fileID: 2800000, guid: 1c47b2ce131685946ba8623d0a320b31, type: 3}
+  - path: ArtLayers/Map_Sparkle/Sparkle_Hat_Base
+    asset: {fileID: 2800000, guid: b2d49524cf97bbf4bb526973321c4d24, type: 3}
+  - path: ArtLayers/Map_Sparkle/Sparkle_Hat_Bow
+    asset: {fileID: 2800000, guid: af9b29e3dc268674fa78da2cbca9b1b2, type: 3}
+  - path: ArtLayers/Map_Sparkle/Sparkle_Leg_L
+    asset: {fileID: 2800000, guid: f92f8808387937a418fe5ab64b940166, type: 3}
+  - path: ArtLayers/Map_Sparkle/Sparkle_Leg_R
+    asset: {fileID: 2800000, guid: 3fb5037da5076f0499d19d7449c6edf0, type: 3}
+  - path: ArtLayers/Map_Sparkle/Sparkle_Mouth
+    asset: {fileID: 2800000, guid: 61965d79ed8dfdc44a1bab57ae200698, type: 3}
+  - path: ArtLayers/Map_Sparkle/Sparkle_Nose
+    asset: {fileID: 2800000, guid: 1872e303d9ecf7247a8721af4bca1f7a, type: 3}
+  - path: ArtLayers/Map_Sparkle/dialog_Hint
+    asset: {fileID: 2800000, guid: 06782824b0d2c2b45af9cbfc92bf4b35, type: 3}
+  - path: ArtLayers/Map_Sparkle/layout
+    asset: {fileID: 4900000, guid: 8d031487500e724489efcc95e964baa0, type: 3}
+  - path: ArtLayers/Popup_Clear_Game1/bg_Dim
+    asset: {fileID: 2800000, guid: a4af1b392a07b0e4fa69cc58bee74f04, type: 3}
+  - path: ArtLayers/Popup_Clear_Game1/btn_Next
+    asset: {fileID: 2800000, guid: 548e86af2cc977644b13ce34a020d139, type: 3}
+  - path: ArtLayers/Popup_Clear_Game1/layout
+    asset: {fileID: 4900000, guid: 2cb2af38737f1f8409f6d13dc2423ea4, type: 3}
+  - path: ArtLayers/Popup_Clear_Game1/popup_Game1_Escalator
+    asset: {fileID: 2800000, guid: 0792a55b9814e3b4a94c84d6a0c25469, type: 3}
+  - path: ArtLayers/Popup_Clear_Game1/popup_Game1_Run
+    asset: {fileID: 2800000, guid: 1699b9939059d404db8990ce84c162a8, type: 3}
+  - path: ArtLayers/Popup_Clear_Game1/popup_Game1_YellowLine
+    asset: {fileID: 2800000, guid: 031ba8b798bde5a4abfad4de5e46b056, type: 3}
+  - path: ArtLayers/Popup_StageSelect_Game1_Careful/Careful_Arm
+    asset: {fileID: 2800000, guid: 63f27f65d4b090d43b46a2e8c4486ab7, type: 3}
+  - path: ArtLayers/Popup_StageSelect_Game1_Careful/Careful_Face
+    asset: {fileID: 2800000, guid: 07fdec90e86129b409b0c3ce8d67fc4b, type: 3}
+  - path: ArtLayers/Popup_StageSelect_Game1_Careful/Careful_UpperBody
+    asset: {fileID: 2800000, guid: 1ec19b59f5c410743890e960ee93edba, type: 3}
+  - path: ArtLayers/Popup_StageSelect_Game1_Careful/layout
+    asset: {fileID: 4900000, guid: 9ca0162d84cfebe478c7ef8d5ad67d5c, type: 3}
+  - path: ArtLayers/Popup_StageSelect_Game1_Smart/Smart_Arm
+    asset: {fileID: 2800000, guid: d47b4b7c213bae44081102bdd457f8de, type: 3}
+  - path: ArtLayers/Popup_StageSelect_Game1_Smart/Smart_Face
+    asset: {fileID: 2800000, guid: a6f842829574ad648b8905ad8c62ebd1, type: 3}
+  - path: ArtLayers/Popup_StageSelect_Game1_Smart/Smart_UpperBody
+    asset: {fileID: 2800000, guid: d4cdfaed0bc69e4469749eb33cfc2a30, type: 3}
+  - path: ArtLayers/Popup_StageSelect_Game1_Smart/bg_StageSelect
+    asset: {fileID: 2800000, guid: 4b33648e76cec9d4bb30c54620529721, type: 3}
+  - path: ArtLayers/Popup_StageSelect_Game1_Smart/btn_Back
+    asset: {fileID: 2800000, guid: 8d7547cdaea5e7e478d4899918846cdf, type: 3}
+  - path: ArtLayers/Popup_StageSelect_Game1_Smart/btn_Go
+    asset: {fileID: 2800000, guid: 28e3903e7ade8e44182e533e3b903bc0, type: 3}
+  - path: ArtLayers/Popup_StageSelect_Game1_Smart/layout
+    asset: {fileID: 4900000, guid: c5429d08c6c699842957c6c7fec953d9, type: 3}
+  - path: ArtLayers/Popup_StageSelect_Game1_Smart/popup_StageSelect
+    asset: {fileID: 2800000, guid: 254cb58f3c71e8843b2bf0a873737e59, type: 3}
+  - path: ArtLayers/Popup_StageSelect_Game1_Sparkle/Sparkle_Arm
+    asset: {fileID: 2800000, guid: 3294bb892db88344bb92a84461e878a3, type: 3}
+  - path: ArtLayers/Popup_StageSelect_Game1_Sparkle/Sparkle_Face
+    asset: {fileID: 2800000, guid: ddd7cd7c91070a64e9844642a8d53f9f, type: 3}
+  - path: ArtLayers/Popup_StageSelect_Game1_Sparkle/Sparkle_UpperBody
+    asset: {fileID: 2800000, guid: e32092bb63b31ce4bbe1aea29050d756, type: 3}
+  - path: ArtLayers/Popup_StageSelect_Game1_Sparkle/layout
+    asset: {fileID: 4900000, guid: ffcf22c920a902043a268df2596d9982, type: 3}
+  - path: ArtLayers/Popup_StageSelect_Game2_Careful/Careful_Arm
+    asset: {fileID: 2800000, guid: f6d37e7704043824f871965d3dd8bfa8, type: 3}
+  - path: ArtLayers/Popup_StageSelect_Game2_Careful/Careful_Face
+    asset: {fileID: 2800000, guid: 591020ddd76bc5644a3a6e3795091085, type: 3}
+  - path: ArtLayers/Popup_StageSelect_Game2_Careful/Careful_UpperBody
+    asset: {fileID: 2800000, guid: 8e84e3afa38a0b442a39d48160782965, type: 3}
+  - path: ArtLayers/Popup_StageSelect_Game2_Careful/layout
+    asset: {fileID: 4900000, guid: 798d54202e2d730438a8b144e2291b61, type: 3}
+  - path: ArtLayers/Popup_StageSelect_Game2_Smart/Smart_Arm
+    asset: {fileID: 2800000, guid: 7762b47212852724d8ab597682ed5693, type: 3}
+  - path: ArtLayers/Popup_StageSelect_Game2_Smart/Smart_Face
+    asset: {fileID: 2800000, guid: 97e60721fa3e1bd498ab00f6fbf1b0b2, type: 3}
+  - path: ArtLayers/Popup_StageSelect_Game2_Smart/Smart_UpperBody
+    asset: {fileID: 2800000, guid: 173082cd95daa2a4abafcf3759a0d70d, type: 3}
+  - path: ArtLayers/Popup_StageSelect_Game2_Smart/bg_StageSelect
+    asset: {fileID: 2800000, guid: f3a0b70b4099890468f19d7b859ee97a, type: 3}
+  - path: ArtLayers/Popup_StageSelect_Game2_Smart/btn_Back
+    asset: {fileID: 2800000, guid: 96a73f0b99bfb944982b5cd3b06c89e7, type: 3}
+  - path: ArtLayers/Popup_StageSelect_Game2_Smart/btn_Go
+    asset: {fileID: 2800000, guid: 6b1786abffa33144399eb91c1a2d7fd6, type: 3}
+  - path: ArtLayers/Popup_StageSelect_Game2_Smart/layout
+    asset: {fileID: 4900000, guid: 994ddcd28e461fa4887cce7720b1db26, type: 3}
+  - path: ArtLayers/Popup_StageSelect_Game2_Smart/popup_StageSelect
+    asset: {fileID: 2800000, guid: 6a70cf3b6c1d5744bbb6bbea30586ce3, type: 3}
+  - path: ArtLayers/Popup_StageSelect_Game2_Sparkle/Sparkle_Arm
+    asset: {fileID: 2800000, guid: f53e31e1a8833344f9df96d5772e70d1, type: 3}
+  - path: ArtLayers/Popup_StageSelect_Game2_Sparkle/Sparkle_Face
+    asset: {fileID: 2800000, guid: 43c92fd0f32df9c479cfee80702a9543, type: 3}
+  - path: ArtLayers/Popup_StageSelect_Game2_Sparkle/Sparkle_UpperBody
+    asset: {fileID: 2800000, guid: 562a38fbe3882f049bb52de1e4e69a5e, type: 3}
+  - path: ArtLayers/Popup_StageSelect_Game2_Sparkle/layout
+    asset: {fileID: 4900000, guid: 4861b55dcee3c7a4abf6096beb83fabe, type: 3}
+  - path: ArtLayers/Sparkle/Careful_Arm_L
+    asset: {fileID: 2800000, guid: b307e2c512e365d45ad381df7f711736, type: 3}
+  - path: ArtLayers/Sparkle/Careful_Arm_R
+    asset: {fileID: 2800000, guid: 18147a451e684444db41de867f0b3bba, type: 3}
+  - path: ArtLayers/Sparkle/Careful_Body
+    asset: {fileID: 2800000, guid: bf1ecdfd571285e4a931ab40db367e09, type: 3}
+  - path: ArtLayers/Sparkle/Careful_Brow_L
+    asset: {fileID: 2800000, guid: 079bae7fa178ffc4b85eddab9cfc4816, type: 3}
+  - path: ArtLayers/Sparkle/Careful_Brow_R
+    asset: {fileID: 2800000, guid: 87eabb234b9d4ac4eadda9e241a3518c, type: 3}
+  - path: ArtLayers/Sparkle/Careful_Cheek_L
+    asset: {fileID: 2800000, guid: eca7979d351ea1344992b909ebb2565e, type: 3}
+  - path: ArtLayers/Sparkle/Careful_Cheek_R
+    asset: {fileID: 2800000, guid: 3e83aafcdbb5aee4a8c9a518a4a6a1f3, type: 3}
+  - path: ArtLayers/Sparkle/Careful_Collar
+    asset: {fileID: 2800000, guid: cd9d075004fb6604988f29c763ecef25, type: 3}
+  - path: ArtLayers/Sparkle/Careful_Ear_L
+    asset: {fileID: 2800000, guid: 91f6cece165917f48a2e0657787ed86a, type: 3}
+  - path: ArtLayers/Sparkle/Careful_Ear_R
+    asset: {fileID: 2800000, guid: b690715df84b6ba44af12271168b369c, type: 3}
+  - path: ArtLayers/Sparkle/Careful_Eye_L
+    asset: {fileID: 2800000, guid: f85e9f32afa78ba438fcdb796ec6238c, type: 3}
+  - path: ArtLayers/Sparkle/Careful_Eye_R
+    asset: {fileID: 2800000, guid: e471fe2abe9ff6542a3173b39517147f, type: 3}
+  - path: ArtLayers/Sparkle/Careful_Face
+    asset: {fileID: 2800000, guid: d28a86ca39bd03641a0d44f6e0e1981a, type: 3}
+  - path: ArtLayers/Sparkle/Careful_Hair_Back
+    asset: {fileID: 2800000, guid: be5ce0b07b9f2db4192303f9199ffcca, type: 3}
+  - path: ArtLayers/Sparkle/Careful_Hair_Front
+    asset: {fileID: 2800000, guid: 4727d5d2b05e84e40b39d58015328521, type: 3}
+  - path: ArtLayers/Sparkle/Careful_Hat_Base
+    asset: {fileID: 2800000, guid: bfa2085d4d21fb441b6d0998a4576884, type: 3}
+  - path: ArtLayers/Sparkle/Careful_Hat_Bow
+    asset: {fileID: 2800000, guid: 48fc93a69fc22e948a1d566b4f53f2d8, type: 3}
+  - path: ArtLayers/Sparkle/Careful_Leg_L
+    asset: {fileID: 2800000, guid: 3601f37bb4712364085c83e967e7f9b3, type: 3}
+  - path: ArtLayers/Sparkle/Careful_Leg_R
+    asset: {fileID: 2800000, guid: 912376fd7421e8544bd20d4ffaf417f6, type: 3}
+  - path: ArtLayers/Sparkle/Careful_Mouth
+    asset: {fileID: 2800000, guid: 72700c1529eda914fb7d56e3c3f6e2a6, type: 3}
+  - path: ArtLayers/Sparkle/Careful_Nose
+    asset: {fileID: 2800000, guid: 7e98aa41f4e36ee45801e8ac732b67c0, type: 3}
+  - path: ArtLayers/Sparkle/Face_txt_Careful
+    asset: {fileID: 2800000, guid: 6748e5a104406374d98eaf25ceaaa943, type: 3}
+  - path: ArtLayers/Sparkle/Shadow
+    asset: {fileID: 2800000, guid: 0fcb813dee0478443b79d6328fed1d94, type: 3}
+  - path: ArtLayers/Sparkle/layout
+    asset: {fileID: 4900000, guid: 52c9d6fbff0e7d64e84056f5654f03c8, type: 3}
+  - path: ArtLayers/smart/Face_txt_Smart
+    asset: {fileID: 2800000, guid: 4f7a0bbd406bff740bf26fbaea3b4c87, type: 3}
+  - path: ArtLayers/smart/Shadow
+    asset: {fileID: 2800000, guid: f5e2457bcad80434cb5f25e9b13b983c, type: 3}
+  - path: ArtLayers/smart/Smart_Arm_L
+    asset: {fileID: 2800000, guid: 285111219afc75d479209a6e44bf08d6, type: 3}
+  - path: ArtLayers/smart/Smart_Arm_R
+    asset: {fileID: 2800000, guid: 58b884433fc2eea41a1ec8bde4f26091, type: 3}
+  - path: ArtLayers/smart/Smart_Body
+    asset: {fileID: 2800000, guid: d1fa84da9ef14254abb4273fdffe443d, type: 3}
+  - path: ArtLayers/smart/Smart_Brow_L
+    asset: {fileID: 2800000, guid: 106c027f00f7eac4690dd0b5eeabcdf8, type: 3}
+  - path: ArtLayers/smart/Smart_Brow_R
+    asset: {fileID: 2800000, guid: 244095c67165c1045867f407ce94acce, type: 3}
+  - path: ArtLayers/smart/Smart_Cape
+    asset: {fileID: 2800000, guid: ccdc6909e075c6a4ca126b3384e131fa, type: 3}
+  - path: ArtLayers/smart/Smart_Cheek_L
+    asset: {fileID: 2800000, guid: 86a736cca66fbf84e81c99887e255cad, type: 3}
+  - path: ArtLayers/smart/Smart_Cheek_R
+    asset: {fileID: 2800000, guid: cb9e4fbd07bbf29408df3f9d0d174ef3, type: 3}
+  - path: ArtLayers/smart/Smart_Collar
+    asset: {fileID: 2800000, guid: b8f8762ecdde87445931fcd3e546d3ca, type: 3}
+  - path: ArtLayers/smart/Smart_Ear_L
+    asset: {fileID: 2800000, guid: 9f5d2ba203a0cb846a081dd3852e1a38, type: 3}
+  - path: ArtLayers/smart/Smart_Ear_R
+    asset: {fileID: 2800000, guid: 88504aa037c3f9e46aed24a0c81996bf, type: 3}
+  - path: ArtLayers/smart/Smart_Eye_L
+    asset: {fileID: 2800000, guid: 57c40bdd065589c4eb8df564e3cc0515, type: 3}
+  - path: ArtLayers/smart/Smart_Eye_R
+    asset: {fileID: 2800000, guid: 7ec2e91cc5d23f241b313c6c7204f716, type: 3}
+  - path: ArtLayers/smart/Smart_Face
+    asset: {fileID: 2800000, guid: 851302581d8474b48837083cbf4aed6c, type: 3}
+  - path: ArtLayers/smart/Smart_Hair
+    asset: {fileID: 2800000, guid: c51b5584ecd62fe4cbac49c372ccc6f5, type: 3}
+  - path: ArtLayers/smart/Smart_Hat_Base
+    asset: {fileID: 2800000, guid: 1e4fe25da09543c47b6d79e1bde84d6d, type: 3}
+  - path: ArtLayers/smart/Smart_Hat_Bow
+    asset: {fileID: 2800000, guid: 3a3ec4d25c9a71c4aba550684afa033c, type: 3}
+  - path: ArtLayers/smart/Smart_Leg_L
+    asset: {fileID: 2800000, guid: aa69a9ebd0b0393489635bfe4f1a3595, type: 3}
+  - path: ArtLayers/smart/Smart_Leg_R
+    asset: {fileID: 2800000, guid: 8e837a6e8fda8ee49a1981e95102a7c5, type: 3}
+  - path: ArtLayers/smart/Smart_Mouth
+    asset: {fileID: 2800000, guid: 1320aef64932af24b907067711b9bbb1, type: 3}
+  - path: ArtLayers/smart/Smart_Nose
+    asset: {fileID: 2800000, guid: 5bffe294fa61d9548b31b8ebbabe3789, type: 3}
+  - path: ArtLayers/smart/layout
+    asset: {fileID: 4900000, guid: 7e59c824c85f0be4890b34b4cceab0b6, type: 3}

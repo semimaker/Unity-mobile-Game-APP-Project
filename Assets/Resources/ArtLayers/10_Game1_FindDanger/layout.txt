@@ -1,8 +1,0 @@
-#source	Assets/Resources/Art/Backgrounds/All sources/10_Game1_FindDanger.psd	911808	639313115100000000
-star3_0	826	886	270	96	1
-btn_Hint	1614	102	191	104	1
-btn_Back	118	102	103	104	1
-title_Game1_FindDanger	671	123	571	59	1
-star3_1	826	886	270	96	0
-star3_2	826	886	270	96	0
-star3_3	826	886	270	96	0

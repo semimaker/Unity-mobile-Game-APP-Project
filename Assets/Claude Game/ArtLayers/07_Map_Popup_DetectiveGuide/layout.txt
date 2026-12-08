@@ -1,0 +1,3 @@
+#source	Assets/Claude Game/Game/UI Image/All sources/07_Map_Popup_DetectiveGuide.psd	2403093	639314449700000000
+popup_DetectiveGuide	151	92	1618	880	1
+btn_OK	799	712	323	128	1

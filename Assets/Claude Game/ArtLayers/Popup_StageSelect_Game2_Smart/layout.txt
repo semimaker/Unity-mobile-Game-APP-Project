@@ -1,0 +1,8 @@
+#source	Assets/Claude Game/Game/Game map/Platform One/Popup_StageSelect_Game2_Smart.psd	2281559	639316364880000000
+bg_StageSelect	0	0	1920	1080	1
+popup_StageSelect	104	84	1712	912	1
+btn_Go	1176	740	323	128	1
+btn_Back	197	164	103	104	1
+Smart_UpperBody	252	854	265	126	1
+Smart_Arm	231	841	85	142	1
+Smart_Face	214	515	347	348	1

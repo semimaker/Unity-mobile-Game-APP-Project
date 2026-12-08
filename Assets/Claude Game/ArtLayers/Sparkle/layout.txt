@@ -1,0 +1,24 @@
+#source	Assets/Claude Game/Game/Characters/Sparkle.psd	4571612	639316207940000000
+Face_txt_Careful	920	580	148	40	1
+Shadow	223	895	317	75	1
+Careful_Leg_L	302	834	77	105	1
+Careful_Leg_R	384	834	77	105	1
+Careful_Arm_L	262	737	68	94	1
+Careful_Arm_R	433	737	68	94	1
+Careful_Body	261	697	241	182	1
+Careful_Collar	313	685	137	51	1
+Careful_Hair_Back	211	437	341	248	1
+Careful_Ear_L	231	575	67	68	1
+Careful_Face	271	482	221	205	1
+Careful_Ear_R	465	575	68	68	1
+Careful_Hair_Front	244	466	276	114	1
+Careful_Brow_R	421	548	42	16	1
+Careful_Brow_L	300	548	43	16	1
+Careful_Mouth	356	638	52	29	1
+Careful_Eye_R	396	568	70	68	1
+Careful_Eye_L	297	568	70	68	1
+Careful_Nose	373	622	17	11	1
+Careful_Cheek_L	288	639	41	14	1
+Careful_Cheek_R	434	639	41	14	1
+Careful_Hat_Base	234	405	281	117	1
+Careful_Hat_Bow	334	372	121	50	1

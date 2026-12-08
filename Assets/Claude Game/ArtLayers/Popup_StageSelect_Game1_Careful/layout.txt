@@ -1,0 +1,4 @@
+#source	Assets/Claude Game/Game/Game map/Platform two/Popup_StageSelect_Game1_Careful.psd	841557	639316238380000000
+Careful_Face	205	531	358	342	1
+Careful_UpperBody	261	850	266	130	1
+Careful_Arm	463	744	137	236	1

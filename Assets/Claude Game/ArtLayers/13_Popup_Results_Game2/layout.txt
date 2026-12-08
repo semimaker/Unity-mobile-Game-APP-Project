@@ -1,0 +1,6 @@
+#source	Assets/Claude Game/Game/UI Image/All sources/13_Popup_Results_Game2.psd	2396707	639314449700000000
+TryAgain_popup	371	89	1178	881	0
+TryAgain_btn_Quit	629	710	323	128	0
+TryAgain_btn_Retry	969	710	323	128	0
+Solved_popup	371	89	1178	881	1
+Solved_btn_Done	799	711	323	128	1

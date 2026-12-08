@@ -1,0 +1,24 @@
+#source	Assets/Claude Game/Game/Characters/smart.psd	4444386	639316207940000000
+Face_txt_Smart	920	580	148	40	1
+Shadow	223	895	317	75	1
+Smart_Leg_L	302	834	77	105	1
+Smart_Leg_R	384	834	77	105	1
+Smart_Arm_L	262	737	68	94	1
+Smart_Arm_R	433	737	68	94	1
+Smart_Body	298	728	167	143	1
+Smart_Cape	261	697	241	98	1
+Smart_Collar	313	685	137	51	1
+Smart_Face	271	482	221	205	1
+Smart_Hair	224	437	315	168	1
+Smart_Ear_L	229	579	67	67	1
+Smart_Nose	373	619	17	12	1
+Smart_Eye_R	394	570	73	64	1
+Smart_Eye_L	296	570	73	64	1
+Smart_Ear_R	467	579	67	67	1
+Smart_Cheek_L	288	639	41	14	1
+Smart_Cheek_R	434	639	41	14	1
+Smart_Brow_R	407	548	48	17	1
+Smart_Brow_L	308	548	48	17	1
+Smart_Mouth	351	639	61	26	1
+Smart_Hat_Base	246	405	281	117	1
+Smart_Hat_Bow	346	372	122	50	1

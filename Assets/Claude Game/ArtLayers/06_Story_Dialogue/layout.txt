@@ -1,0 +1,6 @@
+#source	Assets/Claude Game/Game/UI Image/All sources/06_Story_Dialogue.psd	1049083	639314449700000000
+Dialog_Detective_LetsGo	121	729	1680	232	0
+Dialog_StationStaff_Emergency	121	729	1680	232	0
+Dialog_StationStaff_WhatHappened	121	729	1680	232	0
+Dialog_Narration	121	802	1680	160	1
+btn_Skip	1548	122	257	104	1

@@ -1,0 +1,4 @@
+#source	Assets/Claude Game/Game/Game map/Platform One/Popup_StageSelect_Game2_Sparkle.psd	880077	639316364880000000
+Sparkle_UpperBody	251	859	265	121	1
+Sparkle_Arm	229	841	85	142	1
+Sparkle_Face	194	516	376	350	1
