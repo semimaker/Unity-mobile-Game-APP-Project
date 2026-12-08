@@ -1,0 +1,2 @@
+#source	Assets/Claude Game/Game/Citizen/Mini game2/MG_2_BG_Train.psd	1558744	639318093220120079
+BG_Train	0	0	1460	351	1

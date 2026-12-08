@@ -1,0 +1,3 @@
+#source	Assets/Claude Game/Game/UI Image/All sources/08_Map.psd	550070	639317419260000000
+btn_HowToPlay	1537	102	266	104	1
+btn_Back	117	102	103	104	1

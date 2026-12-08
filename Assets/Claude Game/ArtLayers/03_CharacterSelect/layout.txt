@@ -1,0 +1,18 @@
+#source	Assets/Claude Game/Game/UI Image/All sources/03_CharacterSelect.psd	1469807	639317419260000000
+bg_CharacterSelect	0	0	1920	1080	1
+img_Character_Placeholder	120	392	523	568	1
+Region_card_bg	1274	456	462	232	1
+Region_icon_Dropdown	1635	591	26	18	1
+Region_txt_Yeongnam	1450	580	110	40	0
+Region_txt_Chungcheong	1449	580	111	40	0
+Region_txt_Honam	1449	580	111	39	0
+Region_txt_Gangwon	1449	580	111	40	0
+Region_txt_Capital	1449	580	111	40	1
+Face_card_bg	764	456	462	232	1
+Face_btn_Next	1122	583	29	34	1
+Face_btn_Prev	839	583	29	34	1
+Face_txt_Careful	920	580	148	40	0
+Face_txt_Bright	921	580	147	40	0
+Face_txt_Smart	920	580	148	40	1
+btn_Cancel	696	813	223	152	1
+btn_Go	935	813	869	152	1

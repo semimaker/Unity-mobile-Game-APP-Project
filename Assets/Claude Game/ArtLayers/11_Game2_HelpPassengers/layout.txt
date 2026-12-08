@@ -1,0 +1,9 @@
+#source	Assets/Claude Game/Game/UI Image/All sources/11_Game2_HelpPassengers.psd	909404	639317419260000000
+btn_Hint	1613	102	191	104	1
+btn_Back	117	102	103	104	1
+title_Game2_HelpPassengers	577	125	760	56	1
+star5_1	751	885	418	96	0
+star5_2	751	885	418	96	0
+star5_4	751	885	418	96	0
+star5_3	751	885	418	96	0
+star5_5	751	885	418	96	0

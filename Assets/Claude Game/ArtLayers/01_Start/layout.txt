@@ -1,0 +1,3 @@
+#source	Assets/Claude Game/Game/UI Image/All sources/01_Start.psd	795233	639317419260000000
+btn_Notice	1547	100	257	104	1
+btn_Start	526	833	869	152	1

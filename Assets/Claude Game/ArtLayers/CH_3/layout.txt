@@ -1,0 +1,7 @@
+#source	Assets/Claude Game/Game/Tutorial Situation/CH_3.psd	230253	639317060240000000
+CH_3_Leg_L	36	206	52	94	1
+CH_3_Leg_R	81	208	52	93	1
+CH_3_Arm_R	124	156	67	38	1
+CH_3_Arm_L	-2	159	54	57	1
+CH_3_Body	29	120	118	98	1
+CH_3_Head	9	0	158	124	1

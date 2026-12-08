@@ -1,0 +1,4 @@
+#source	Assets/Claude Game/Game/Citizen/Mini game2/MG_2_BG.psd	5499878	639318093220079505
+BG_minigame_2	-14	-224	1694	565	1
+BG_Flatform	-603	316	2886	189	1
+BG_Loof	-314	-321	2630	876	1

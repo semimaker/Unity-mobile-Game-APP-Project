@@ -1,0 +1,6 @@
+#source	Assets/Claude Game/Game/Citizen/Mini game2/CH_9.psd	344394	639318093220019139
+CH_9_Leg_R	93	188	99	178	1
+CH_9_Leg_L	11	206	121	160	1
+CH_9_Arm_R	138	121	77	88	1
+CH_9_Body	24	0	179	245	1
+CH_9_Arm_L	20	139	88	109	1

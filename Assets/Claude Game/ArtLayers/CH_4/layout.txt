@@ -1,0 +1,9 @@
+#source	Assets/Claude Game/Game/Tutorial Situation/CH_4.psd	143021	639317063640000000
+CH_4_Leg_R	75	164	72	139	1
+CH_4_Leg_L	0	157	110	124	1
+CH_4_Arm_R	170	116	113	62	1
+Ch_4_Body	49	106	154	98	1
+CH_4_SuitCase	130	155	126	163	1
+CH_4_Arm_L	96	106	96	85	1
+CH_4_Head	99	0	138	123	1
+CH_4_Eye	138	68	75	18	1

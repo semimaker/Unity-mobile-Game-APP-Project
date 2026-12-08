@@ -1,0 +1,10 @@
+#source	Assets/Claude Game/Game/Game map/Platform two/Game1_FindDanger.psd	5245133	639317419260000000
+bg_Game1	0	0	1920	1080	1
+btn_Hint	1614	102	191	104	1
+btn_Back	118	102	103	104	1
+title_Game1_FindDanger	671	123	571	59	1
+bg_Map	271	250	1378	735	1
+star3_0	826	804	270	96	1
+star3_1	826	804	270	96	1
+star3_2	826	804	270	96	1
+star3_3	826	804	270	96	1

@@ -1,0 +1,2 @@
+#source	Assets/Claude Game/Game/UI Image/All sources/09_Popup_StageSelect.psd	395004	639317419260000000
+btn_Back	197	166	103	104	1

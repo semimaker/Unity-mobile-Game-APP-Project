@@ -1,0 +1,6 @@
+#source	Assets/Claude Game/Game/Game map/Platform two/Popup_Clear_Game1.psd	28551272	639317419260000000
+bg_Dim	0	0	1920	1080	1
+popup_Game1_Run	258	130	1452	796	1
+popup_Game1_Escalator	258	130	1452	796	1
+popup_Game1_YellowLine	258	130	1452	796	1
+btn_Next	798	710	324	128	1
