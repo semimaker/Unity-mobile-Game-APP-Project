@@ -20,9 +20,11 @@
 #### 개발 목적  
 철도 안전 교육을 보다 쉽게 교육하고자 아이들의 흥미를 자아낼 수 있는 디스플레이 게임을 활용한 게임 개발 진행.
 
-## 게임 프로젝트 실행(UI 도입)
+## 게임 UI 개선
 https://github.com/user-attachments/assets/a70bb691-c4f9-4889-8ea4-75c7206c1db0
 
+## 게임 개발 완성(FINAL)
+https://github.com/user-attachments/assets/e2a21022-72dc-47a1-9889-d7276718cd9d
 
 
 
